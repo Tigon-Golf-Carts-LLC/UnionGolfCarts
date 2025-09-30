@@ -80,16 +80,7 @@ export default function Navigation() {
                       </Link>
                     </DropdownMenuItem>
                   ))}
-                </DropdownMenuContent>
-              </DropdownMenu>
-              
-              {/* About Dropdown */}
-              <DropdownMenu>
-                <DropdownMenuTrigger className="flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors">
-                  About
-                  <ChevronDown className="ml-1 h-4 w-4" />
-                </DropdownMenuTrigger>
-                <DropdownMenuContent align="end">
+                  <div className="border-t my-1"></div>
                   <DropdownMenuItem asChild>
                     <Link href="/about" className="w-full">
                       About Us
@@ -167,35 +158,29 @@ export default function Navigation() {
                       >
                         View All Towns →
                       </Link>
+                      <div className="border-t my-2"></div>
+                      <Link
+                        href="/about"
+                        className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                      >
+                        About Us
+                      </Link>
+                      <Link
+                        href="/financing"
+                        className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                      >
+                        Financing
+                      </Link>
+                      <Link
+                        href="/eco-impact"
+                        className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                      >
+                        Eco-Impact Calculator
+                      </Link>
                     </div>
-                  </div>
-                  
-                  {/* Mobile About Section */}
-                  <div className="border-t pt-4">
-                    <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">
-                      About
-                    </div>
-                    <Link
-                      href="/about"
-                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      About Us
-                    </Link>
-                    <Link
-                      href="/financing"
-                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      Financing
-                    </Link>
-                    <Link
-                      href="/eco-impact"
-                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      Eco-Impact Calculator
-                    </Link>
                   </div>
                   
                   <div className="border-t pt-4 mt-4">

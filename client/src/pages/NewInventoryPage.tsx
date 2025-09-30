@@ -60,7 +60,7 @@ export default function NewInventoryPage() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                Golf Cart Inventory
+                Golf Cart Inventory In Union
               </h1>
               <p className="text-xl mb-8 max-w-3xl mx-auto">
                 Discover our extensive selection of premium golf carts from leading brands. 

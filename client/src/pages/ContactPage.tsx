@@ -111,11 +111,11 @@ export default function ContactPage() {
   return (
     <>
       <SEOHead 
-        title="Contact Bayville Golf Carts"
-        description="Connect with Bayville Golf Carts for premier sales, service, and support throughout New Jersey with expert assistance at 385 Atlantic City Blvd. Call 1-844-844-6638."
-        keywords="contact Bayville golf carts, golf cart sales New Jersey, Bayville area golf cart service, Bayville showroom"
-        canonicalUrl="https://bayvillegolfcarts.com/contact"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 6_1756238390940.jpeg"
+        title="Contact UNION Golf Carts"
+        description="Connect with UNION Golf Carts for premier sales, service, and support throughout Union County, New Jersey. Call 1-908-555-0123."
+        keywords="contact Union golf carts, golf cart sales Union County NJ, Union County golf cart service"
+        canonicalUrl="https://uniongolfcarts.com/contact"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 3_1756238390939.jpeg"
         ogType="website"
       />
 
@@ -124,20 +124,20 @@ export default function ContactPage() {
         <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("contact")}>
           <div className="max-w-7xl mx-auto text-center">
             <h1 className="text-5xl font-bold mb-6">
-              Contact Bayville Golf Carts
+              Contact UNION Golf Carts
             </h1>
             <p className="text-xl mb-8 max-w-3xl mx-auto">
-              Get in touch with our team for sales, service, and support throughout Bayville area, NJ. 
-              Located at 385 Atlantic City Blvd, Bayville, NJ 08721. Call us today.
+              Get in touch with our team for sales, service, and support throughout Union County, NJ. 
+              Serving all 24 municipalities in Union County.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:1-908-555-0123">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call 1-908-555-0123
                 </Button>
               </a>
-              <a href="mailto:info@bayvillegolfcarts.com">
+              <a href="mailto:info@uniongolfcarts.com">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
                   <Mail className="w-5 h-5 mr-2" />
                   Email Us

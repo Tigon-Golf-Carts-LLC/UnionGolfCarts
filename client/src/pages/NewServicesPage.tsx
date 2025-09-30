@@ -55,7 +55,7 @@ export default function NewServicesPage() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center">
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
-                Professional Golf Cart Services
+                UNION Golf Cart Services
               </h1>
               <p className="text-xl mb-8 max-w-3xl mx-auto">
                 Keep your golf cart running smoothly with our comprehensive service offerings. 
