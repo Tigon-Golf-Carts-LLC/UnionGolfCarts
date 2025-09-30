@@ -1,0 +1,181 @@
+Goal:
+Remix the Replit app into UnionGolfCarts.com, branded as Union Golf Carts. The site will highlight Union County, New Jersey with dedicated pages for every municipality, borough, and neighborhood.
+
+Step 1: Global Rebrand
+
+Replace all old brand mentions with Union Golf Carts.
+
+Update all <title>, <meta> descriptions, <h1>, <h2>, <h3> headers, and sitewide branding.
+
+Update assets and directories:
+
+/public/images/old-logo.png → /public/images/union-golf-carts-logo.png
+
+/pages/oldbrand/ → /pages/union-golf-carts/
+
+Confirm routing, navigation, and imports update cleanly.
+
+Step 2: County Landing Page
+
+URL: /union-county-new-jersey
+
+Title:
+Golf Carts for Sale and Rentals in Union County, New Jersey | Union Golf Carts
+
+Meta Description:
+"Explore golf carts for sale, rentals, and service in Union County, New Jersey. Serving Elizabeth, Linden, Plainfield, Union Township, and all nearby towns."
+
+Content:
+
+Introductory county overview.
+
+Grid of municipality links.
+
+Call-to-action: “Call Union Golf Carts today for sales, rentals, and service.”
+
+Step 3: Municipality Pages
+
+Each municipality must have its own dedicated landing page.
+
+Municipality	URL Path
+Berkeley Heights	/union-county/berkeley-heights
+Clark	/union-county/clark
+Cranford	/union-county/cranford
+Elizabeth	/union-county/elizabeth
+Elizabethport	/union-county/elizabethport
+Fanwood	/union-county/fanwood
+Garwood	/union-county/garwood
+Hillside	/union-county/hillside
+Kenilworth	/union-county/kenilworth
+Linden	/union-county/linden
+Mountainside	/union-county/mountainside
+New Providence	/union-county/new-providence
+Plainfield	/union-county/plainfield
+Rahway	/union-county/rahway
+Roselle	/union-county/roselle
+Roselle Park	/union-county/roselle-park
+Scotch Plains	/union-county/scotch-plains
+Springfield	/union-county/springfield
+Summit	/union-county/summit
+Union Township	/union-county/union-township
+Union (short form)	/union-county/union
+Vauxhall	/union-county/vauxhall
+Westfield	/union-county/westfield
+Winfield	/union-county/winfield
+Step 4: Page Content Rules
+
+Every town/municipality page must include:
+
+H1 Example:
+Golf Carts in Linden, Union County, New Jersey
+
+Meta Title Example:
+Golf Carts for Sale and Rentals in Linden, NJ | Union Golf Carts
+
+Meta Description Example:
+"Buy, rent, or service golf carts in Linden, New Jersey. Serving Union County with premium electric and street-legal golf carts."
+
+Body Content:
+
+Short intro about that town.
+
+Links to nearby municipalities.
+
+Call-to-action with contact details.
+
+Step 5: Dynamic JSON for Locations
+
+Create a locations.json file to power routing and metadata:
+
+[
+  { "name": "Berkeley Heights", "slug": "berkeley-heights" },
+  { "name": "Clark", "slug": "clark" },
+  { "name": "Cranford", "slug": "cranford" },
+  { "name": "Elizabeth", "slug": "elizabeth" },
+  { "name": "Elizabethport", "slug": "elizabethport" },
+  { "name": "Fanwood", "slug": "fanwood" },
+  { "name": "Garwood", "slug": "garwood" },
+  { "name": "Hillside", "slug": "hillside" },
+  { "name": "Kenilworth", "slug": "kenilworth" },
+  { "name": "Linden", "slug": "linden" },
+  { "name": "Mountainside", "slug": "mountainside" },
+  { "name": "New Providence", "slug": "new-providence" },
+  { "name": "Plainfield", "slug": "plainfield" },
+  { "name": "Rahway", "slug": "rahway" },
+  { "name": "Roselle", "slug": "roselle" },
+  { "name": "Roselle Park", "slug": "roselle-park" },
+  { "name": "Scotch Plains", "slug": "scotch-plains" },
+  { "name": "Springfield", "slug": "springfield" },
+  { "name": "Summit", "slug": "summit" },
+  { "name": "Union Township", "slug": "union-township" },
+  { "name": "Union", "slug": "union" },
+  { "name": "Vauxhall", "slug": "vauxhall" },
+  { "name": "Westfield", "slug": "westfield" },
+  { "name": "Winfield", "slug": "winfield" }
+]
+
+Step 6: SEO Automation
+
+Dynamic Title Rule:
+
+<title>{`${pageH1} | Union Golf Carts`}</title>
+
+
+Dynamic Meta Description:
+"Explore golf carts in [Location]. Call Union Golf Carts today for rentals, sales, and service in Union County, New Jersey."
+
+OpenGraph:
+
+Auto-generate og:title, og:description, and og:image per town.
+
+Step 7: Navigation
+
+Main navigation must include:
+
+Home
+
+Union County Overview (/union-county-new-jersey)
+
+Municipalities dropdown (populated via locations.json)
+
+Sales
+
+Rentals
+
+Service
+
+Contact
+
+Step 8: Media Updates
+
+Replace all imagery with Union Golf Carts branded graphics.
+
+Rename images for SEO:
+
+elizabeth-golf-cart.jpg
+
+westfield-golf-cart-rentals.png
+
+Add descriptive alt text:
+"Street-legal golf cart in Cranford, New Jersey"
+
+Step 9: Testing & Deployment
+
+Verify all 24+ location pages route correctly.
+
+Confirm SEO optimization passes Google Lighthouse tests.
+
+Deploy and map to UnionGolfCarts.com.
+
+Example: Elizabeth Page
+
+URL: /union-county/elizabeth
+
+H1: Golf Carts in Elizabeth, Union County, New Jersey
+
+Title: Golf Carts for Sale and Rentals in Elizabeth, NJ | Union Golf Carts
+
+Meta Description:
+"Buy, rent, or service golf carts in Elizabeth, New Jersey. Serving Union County with premium electric and street-legal golf carts."
+
+This setup ensures Union Golf Carts has one hub page for the county, plus 24 municipality pages, all dynamically managed with JSON, fully branded, and optimized for SEO.
