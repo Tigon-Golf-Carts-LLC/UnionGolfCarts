@@ -13,8 +13,8 @@ export default function DenagoEvRoverXXL() {
       <SEOHead 
         title="Rover XXL"
         description="Experience the DENAGO EV Rover XXL with maximum seating and cargo capacity as our largest luxury model for ultimate group transportation. Call 1-844-844-6638."
-        keywords="DENAGO EV Rover XXL, 8-passenger golf cart, maximum capacity, luxury electric vehicle, DENAGO dealer Bayville NJ"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg"
+        keywords="DENAGO EV Rover XXL, 8-passenger golf cart, maximum capacity, luxury electric vehicle, DENAGO dealer Union County NJ"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 2_1756238390939.jpeg"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

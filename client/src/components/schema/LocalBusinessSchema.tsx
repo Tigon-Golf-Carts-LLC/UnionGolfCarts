@@ -24,22 +24,22 @@ interface LocalBusinessSchemaProps {
 }
 
 export default function LocalBusinessSchema({
-  name = "Bayville Golf Carts",
-  description = "Premier golf cart dealership in Bayville, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
+  name = "Union Golf Carts",
+  description = "Premier golf cart dealership in Union County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "Serving Ocean County",
-    addressLocality: "Bayville",
+    streetAddress: "Serving Union County",
+    addressLocality: "Union County",
     addressRegion: "NJ",
-    postalCode: "08721",
+    postalCode: "",
     addressCountry: "US"
   },
   geo = {
-    latitude: "39.9106",
-    longitude: "-74.1569"
+    latitude: "40.6639",
+    longitude: "-74.3073"
   },
-  telephone = "1-844-844-6638",
-  email = "info@bayvillegolfcarts.com",
-  url = "https://bayvillegolfcarts.com",
+  telephone = "1-908-555-0123",
+  email = "info@uniongolfcarts.com",
+  url = "https://uniongolfcarts.com",
   openingHours = [
     "Mo-Fr 09:00-18:00",
     "Sa 09:00-17:00",
@@ -47,7 +47,7 @@ export default function LocalBusinessSchema({
   ],
   paymentAccepted = ["Cash", "Credit Card", "Debit Card", "Check", "Financing"],
   businessType = "Golf Cart Dealership",
-  areaServed = "Ocean County, NJ"
+  areaServed = "Union County, NJ"
 }: LocalBusinessSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
+        "url": "https://uniongolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
+        "url": "https://uniongolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
         "width": 400,
         "height": 400
       },
@@ -106,9 +106,9 @@ export default function LocalBusinessSchema({
         "name": areaServed
       },
       "sameAs": [
-        "https://www.facebook.com/bayvillegolfcarts/",
-        "https://twitter.com/BayvilleGolfCarts",
-        "https://www.pinterest.com/bayvillegolfcarts/"
+        "https://www.facebook.com/uniongolfcarts/",
+        "https://twitter.com/UnionGolfCarts",
+        "https://www.pinterest.com/uniongolfcarts/"
       ],
       "hasOfferCatalog": {
         "@type": "OfferCatalog",

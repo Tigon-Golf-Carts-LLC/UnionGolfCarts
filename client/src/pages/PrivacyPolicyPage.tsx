@@ -5,9 +5,9 @@ export function PrivacyPolicyPage() {
     <>
       <SEOHead 
         title="Privacy Policy"
-        description="Learn how Bayville Golf Carts collects, uses and protects your personal information when you visit our website or purchase golf carts with transparency. Call 1-844-844-6638."
-        keywords="privacy policy, data protection, personal information, Bayville Golf Carts"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 6_1756238390940.jpeg"
+        description="Learn how Union Golf Carts collects, uses and protects your personal information when you visit our website or purchase golf carts with transparency. Call 1-908-555-0123."
+        keywords="privacy policy, data protection, personal information, Union Golf Carts"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 6_1756238390940.jpeg"
       />
       <div className="min-h-screen bg-gray-50 py-12">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -20,7 +20,7 @@ export function PrivacyPolicyPage() {
               </p>
               
               <p className="mb-6">
-                At Bayville Golf Carts, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website bayvillegolfcarts.com or engage with our services.
+                At Union Golf Carts, we are committed to protecting your privacy and ensuring the security of your personal information. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website uniongolfcarts.com or engage with our services.
               </p>
 
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Information We Collect</h2>
@@ -116,11 +116,11 @@ export function PrivacyPolicyPage() {
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Contact Information</h2>
               <p className="mb-4">If you have any questions about this Privacy Policy or our privacy practices, please contact us:</p>
               <div className="bg-gray-50 p-6 rounded-lg">
-                <p className="mb-2"><strong>Bayville Golf Carts</strong></p>
-                <p className="mb-2">Email: info@bayvillegolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
-                <p className="mb-2">Serving Bayville, New Jersey</p>
-                <p>Website: bayvillegolfcarts.com</p>
+                <p className="mb-2"><strong>Union Golf Carts</strong></p>
+                <p className="mb-2">Email: info@uniongolfcarts.com</p>
+                <p className="mb-2">Phone: 1-908-555-0123</p>
+                <p className="mb-2">Serving Union County, New Jersey</p>
+                <p>Website: uniongolfcarts.com</p>
               </div>
 
               <p className="mt-8 text-sm text-gray-600">

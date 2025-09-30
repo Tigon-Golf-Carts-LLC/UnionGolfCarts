@@ -10,9 +10,9 @@ export default function DenagoEvRoverXl6Page() {
       price="$11,995"
       image={denagoEvRoverXL6Image}
       seoTitle="DENAGO EV ROVER XL6"
-      seoDescription="Experience the DENAGO EV ROVER XL6 electric golf cart in Bayville, New Jersey - extended 6-seat configuration with premium materials and enhanced comfort. Call 1-844-844-6638."
-      seoKeywords="DENAGO EV ROVER XL6, extended 6-seat, premium golf cart, Bayville, New Jersey"
-      canonicalUrl="https://bayvillegolfcarts.com/vehicles/denago-ev-rover-xl6"
+      seoDescription="Experience the DENAGO EV ROVER XL6 electric golf cart in Union County, New Jersey - extended 6-seat configuration with premium materials and enhanced comfort. Call 1-844-844-6638."
+      seoKeywords="DENAGO EV ROVER XL6, extended 6-seat, premium golf cart, Union County, New Jersey"
+      canonicalUrl="https://uniongolfcarts.com/vehicles/denago-ev-rover-xl6"
       seats="6"
       range="50 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function DenagoEvRoverXl6Page() {
         "Superior Build Quality",
         "Modern Design"
       ]}
-      description="Extended 6-seat configuration with premium materials and enhanced comfort features. The DENAGO EV ROVER XL6 represents the pinnacle of family electric vehicle luxury in Bayville."
+      description="Extended 6-seat configuration with premium materials and enhanced comfort features. The DENAGO EV ROVER XL6 represents the pinnacle of family electric vehicle luxury in Union County."
       tigoUrl="https://tigongolfcarts.com/denago-ev/rover-xl6/"
     />
   );

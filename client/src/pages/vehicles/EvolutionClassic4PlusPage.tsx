@@ -10,9 +10,9 @@ export default function EvolutionClassic4PlusPage() {
       price="$6,995"
       image={evolutionClassic4PlusImage}
       seoTitle="EVOLUTION CLASSIC 4 PLUS"
-      seoDescription="Experience the EVOLUTION CLASSIC 4 PLUS electric golf cart in Bayville, New Jersey - traditional 4-passenger golf cart with classic design and reliable performance. Call 1-844-844-6638."
-      seoKeywords="EVOLUTION CLASSIC 4 PLUS, traditional golf cart, classic design, Bayville, New Jersey"
-      canonicalUrl="https://bayvillegolfcarts.com/vehicles/evolution-classic-4-plus"
+      seoDescription="Experience the EVOLUTION CLASSIC 4 PLUS electric golf cart in Union County, New Jersey - traditional 4-passenger golf cart with classic design and reliable performance. Call 1-844-844-6638."
+      seoKeywords="EVOLUTION CLASSIC 4 PLUS, traditional golf cart, classic design, Union County, New Jersey"
+      canonicalUrl="https://uniongolfcarts.com/vehicles/evolution-classic-4-plus"
       seats="4"
       range="35 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function EvolutionClassic4PlusPage() {
         "Easy Operation",
         "Value-Oriented"
       ]}
-      description="Traditional 4-passenger golf cart with classic design and reliable performance. The EVOLUTION CLASSIC 4 PLUS offers timeless styling with modern electric efficiency for Bayville golf enthusiasts."
+      description="Traditional 4-passenger golf cart with classic design and reliable performance. The EVOLUTION CLASSIC 4 PLUS offers timeless styling with modern electric efficiency for Union County golf enthusiasts."
       tigoUrl="https://tigongolfcarts.com/evolution/classic/4-plus/"
     />
   );

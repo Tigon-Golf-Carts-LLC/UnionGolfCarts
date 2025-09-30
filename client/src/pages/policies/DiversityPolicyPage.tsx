@@ -220,10 +220,10 @@ export default function DiversityPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Human Resources Department</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@bayvillegolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Email: info@uniongolfcarts.com</p>
+                <p className="mb-2">Phone: 1-908-555-0123</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
-                <p className="mb-2">Website: bayvillegolfcarts.com</p>
+                <p className="mb-2">Website: uniongolfcarts.com</p>
                 <p>Confidential reporting and support available</p>
               </div>
             </div>

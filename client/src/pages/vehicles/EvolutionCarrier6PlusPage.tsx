@@ -10,9 +10,9 @@ export default function EvolutionCarrier6PlusPage() {
       price="$9,595"
       image={evolutionCarrier6PlusImage}
       seoTitle="EVOLUTION CARRIER 6 PLUS"
-      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Bayville, New Jersey - 6-passenger utility vehicle with enhanced cargo capacity and work features. Call 1-844-844-6638."
-      seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Bayville, New Jersey"
-      canonicalUrl="https://bayvillegolfcarts.com/vehicles/evolution-carrier-6-plus"
+      seoDescription="Discover the EVOLUTION CARRIER 6 PLUS electric golf cart in Union County, New Jersey - 6-passenger utility vehicle with enhanced cargo capacity and work features. Call 1-844-844-6638."
+      seoKeywords="EVOLUTION CARRIER 6 PLUS, utility golf cart, 6-passenger, cargo capacity, Union County, New Jersey"
+      canonicalUrl="https://uniongolfcarts.com/vehicles/evolution-carrier-6-plus"
       seats="6"
       range="38 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function EvolutionCarrier6PlusPage() {
         "Commercial Grade",
         "Reliable Power"
       ]}
-      description="6-passenger utility vehicle with enhanced cargo capacity and work features. The EVOLUTION CARRIER 6 PLUS is designed for both passenger transport and utility work in Bayville communities."
+      description="6-passenger utility vehicle with enhanced cargo capacity and work features. The EVOLUTION CARRIER 6 PLUS is designed for both passenger transport and utility work in Union County communities."
       tigoUrl="https://tigongolfcarts.com/evolution/carrier/6-plus/"
     />
   );

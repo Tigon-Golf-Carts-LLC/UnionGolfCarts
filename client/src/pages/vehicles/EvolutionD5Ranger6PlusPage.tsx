@@ -10,9 +10,9 @@ export default function EvolutionD5Ranger6PlusPage() {
       price="$11,595"
       image={evolutionD5Ranger6PlusImage}
       seoTitle="EVOLUTION D5 RANGER 6 PLUS"
-      seoDescription="Experience the EVOLUTION D5 RANGER 6 PLUS electric golf cart in Bayville, New Jersey - extended 6-passenger seating with premium comfort and enhanced features. Call 1-844-844-6638."
-      seoKeywords="EVOLUTION D5 RANGER 6 PLUS, 6-seat golf cart, extended seating, Bayville, New Jersey"
-      canonicalUrl="https://bayvillegolfcarts.com/vehicles/evolution-d5-ranger-6-plus"
+      seoDescription="Experience the EVOLUTION D5 RANGER 6 PLUS electric golf cart in Union County, New Jersey - extended 6-passenger seating with premium comfort and enhanced features. Call 1-844-844-6638."
+      seoKeywords="EVOLUTION D5 RANGER 6 PLUS, 6-seat golf cart, extended seating, Union County, New Jersey"
+      canonicalUrl="https://uniongolfcarts.com/vehicles/evolution-d5-ranger-6-plus"
       seats="6"
       range="40 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD5Ranger6PlusPage() {
         "Reliable Operation",
         "Quality Craftsmanship"
       ]}
-      description="Extended 6-passenger seating with premium comfort and enhanced features. The EVOLUTION D5 RANGER 6 PLUS provides spacious family transportation with reliable performance for Bayville adventures."
+      description="Extended 6-passenger seating with premium comfort and enhanced features. The EVOLUTION D5 RANGER 6 PLUS provides spacious family transportation with reliable performance for Union County adventures."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-ranger/6-plus/"
     />
   );

@@ -48,30 +48,30 @@ export default function InventoryPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://bayvillegolfcarts.com" },
-    { name: "Inventory", url: "https://bayvillegolfcarts.com/inventory" }
+    { name: "Home", url: "https://uniongolfcarts.com" },
+    { name: "Inventory", url: "https://uniongolfcarts.com/inventory" }
   ];
 
   return (
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Golf Cart Inventory - Bayville Golf Carts"
-        description="Browse premium electric golf carts from DENAGO and Evolution at Bayville Golf Carts with expert service throughout New Jersey. Call 1-844-844-6638."
-        keywords="golf cart inventory Bayville NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
-        canonicalUrl="https://bayvillegolfcarts.com/inventory"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg"
+        title="Golf Cart Inventory - Union Golf Carts"
+        description="Browse premium electric golf carts from DENAGO and Evolution at Union Golf Carts with expert service throughout New Jersey. Call 1-908-555-0123."
+        keywords="golf cart inventory Union County NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
+        canonicalUrl="https://uniongolfcarts.com/inventory"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 2_1756238390939.jpeg"
       />
       <AllSchemas 
         pageType="inventory" 
         pageData={{
-          title: "Golf Cart Inventory - Bayville Golf Carts",
-          description: "Browse premium electric golf carts from DENAGO and Evolution at Bayville Golf Carts with expert service throughout New Jersey.",
-          url: "https://bayvillegolfcarts.com/inventory",
+          title: "Golf Cart Inventory - Union Golf Carts",
+          description: "Browse premium electric golf carts from DENAGO and Evolution at Union Golf Carts with expert service throughout New Jersey.",
+          url: "https://uniongolfcarts.com/inventory",
           breadcrumbs: breadcrumbItems,
           collectionItems: vehicles?.map(vehicle => ({
             name: vehicle.name,
-            url: `https://bayvillegolfcarts.com/vehicle/${vehicle.id}`,
+            url: `https://uniongolfcarts.com/vehicle/${vehicle.id}`,
             description: `${vehicle.brand} ${vehicle.name} electric golf cart`,
             image: vehicle.images[0]
           })) || [],
@@ -179,8 +179,8 @@ export default function InventoryPage() {
                 Contact Our Team
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 w-full sm:w-auto" onClick={() => window.open("tel:1-844-844-6638")}>
-              Call 1-844-844-6638
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 w-full sm:w-auto" onClick={() => window.open("tel:1-908-555-0123")}>
+              Call 1-908-555-0123
             </Button>
           </div>
         </div>

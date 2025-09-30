@@ -6,9 +6,9 @@ export default function DeliveryPolicyPage() {
     <>
       <SEOHead 
         title="Delivery Policy"
-        description="Learn about comprehensive delivery options, fees and policies for golf cart purchases and rentals in Bayville, New Jersey with professional service. Call 1-844-844-6638."
-        keywords="delivery policy, golf cart delivery, Bayville NJ delivery, New Jersey golf cart shipping"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg"
+        description="Learn about comprehensive delivery options, fees and policies for golf cart purchases and rentals in Union County, New Jersey with professional service. Call 1-908-555-0123."
+        keywords="delivery policy, golf cart delivery, Union County NJ delivery, New Jersey golf cart shipping"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 5_1756238390939.jpeg"
       />
       
       {/* Hero Section */}
@@ -34,7 +34,7 @@ export default function DeliveryPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Delivery Overview</h2>
               <p className="mb-6">
-                Bayville Golf Carts offers comprehensive delivery services throughout New Jersey 
+                Union Golf Carts offers comprehensive delivery services throughout New Jersey 
                 and surrounding areas. Our delivery policy ensures safe, timely, and professional 
                 transport of your golf cart purchase or rental.
               </p>
@@ -156,8 +156,8 @@ export default function DeliveryPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Delivery Scheduling</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@bayvillegolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Email: info@uniongolfcarts.com</p>
+                <p className="mb-2">Phone: 1-908-555-0123</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p className="mb-2">Hours: Monday-Saturday 8:00 AM - 6:00 PM</p>
                 <p>Sunday: 10:00 AM - 4:00 PM</p>

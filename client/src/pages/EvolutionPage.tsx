@@ -227,10 +227,10 @@ export default function EvolutionPage() {
     <>
       <SEOHead 
         title="EVOLUTION Golf Carts"
-        description="Discover EVOLUTION golf carts in Bayville, New Jersey with complete D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN and D6 MAX series lineup. Call 1-844-844-6638."
-        keywords="EVOLUTION golf carts Bayville NJ, electric golf carts New Jersey, EVOLUTION D5 RANGER, EVOLUTION MAVERICK, EVOLUTION CLASSIC, golf cart sales New Jersey"
-        canonicalUrl="https://bayvillegolfcarts.com/evolution"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg"
+        description="Discover EVOLUTION golf carts in Union County, New Jersey with complete D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN and D6 MAX series lineup. Call 1-908-555-0123."
+        keywords="EVOLUTION golf carts Union County NJ, electric golf carts New Jersey, EVOLUTION D5 RANGER, EVOLUTION MAVERICK, EVOLUTION CLASSIC, golf cart sales New Jersey"
+        canonicalUrl="https://uniongolfcarts.com/evolution"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 5_1756238390939.jpeg"
         ogType="product.group"
       />
 
@@ -249,13 +249,13 @@ export default function EvolutionPage() {
             </h1>
             <p className="text-2xl mb-8 max-w-4xl mx-auto">
               Experience the evolution of electric vehicle excellence. EVOLUTION golf carts deliver 
-              premium quality, innovative design, and reliable performance for Sussex County, Delaware.
+              premium quality, innovative design, and reliable performance for Union County, New Jersey.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:1-908-555-0123">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call 1-908-555-0123
                 </Button>
               </a>
               <Link href="/inventory">
@@ -279,7 +279,7 @@ export default function EvolutionPage() {
                   EVOLUTION represents the perfect balance of innovation, quality, and value in 
                   electric vehicle manufacturing. With a comprehensive lineup ranging from classic 
                   golf carts to high-performance utility vehicles, EVOLUTION delivers solutions 
-                  for every need in Sussex County's diverse coastal and suburban communities.
+                  for every need in Union County's diverse coastal and suburban communities.
                 </p>
                 <div className="grid grid-cols-1 gap-4">
                   {evolutionFeatures.map((feature, index) => (
@@ -379,7 +379,7 @@ export default function EvolutionPage() {
                 Complete EVOLUTION Vehicle Lineup  
               </h2>
               <p className="text-xl text-gray-600">
-                Explore all 6 EVOLUTION electric vehicle models available in Ocean County
+                Explore all 6 EVOLUTION electric vehicle models available in Union County
               </p>
             </div>
 
@@ -453,7 +453,7 @@ export default function EvolutionPage() {
           <div className="max-w-7xl mx-auto">
             <div className="text-center mb-12">
               <h2 className="text-4xl font-bold mb-4 text-gray-900">
-                Why Choose EVOLUTION in Ocean County?
+                Why Choose EVOLUTION in Union County?
               </h2>
             </div>
 
@@ -489,7 +489,7 @@ export default function EvolutionPage() {
                 <MapPin className="w-16 h-16 text-theme-orange mx-auto mb-4" />
                 <h3 className="text-xl font-bold text-gray-900 mb-4">Local Support</h3>
                 <p className="text-gray-600">
-                  Expert EVOLUTION service and genuine parts support right here in Ocean County 
+                  Expert EVOLUTION service and genuine parts support right here in Union County 
                   with factory-trained technicians and comprehensive warranties.
                 </p>
               </div>
@@ -508,10 +508,10 @@ export default function EvolutionPage() {
               and find the perfect electric vehicle for your needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-844-844-6638">
+              <a href="tel:1-908-555-0123">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-844-844-6638
+                  Call 1-908-555-0123
                 </Button>
               </a>
               <Link href="/contact">

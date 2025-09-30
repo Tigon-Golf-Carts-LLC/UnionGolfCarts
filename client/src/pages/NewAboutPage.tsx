@@ -15,7 +15,7 @@ export default function NewAboutPage() {
       name: "Michael Thompson",
       role: "Owner & General Manager",
       experience: "15+ years in recreational vehicle sales",
-      description: "Passionate about providing all Bayville area communities with the best golf cart experience throughout New Jersey."
+      description: "Passionate about providing all Union County area communities with the best golf cart experience throughout New Jersey."
     },
     {
       name: "Sarah Martinez",
@@ -63,10 +63,10 @@ export default function NewAboutPage() {
   return (
     <>
       <SEOHead 
-        title="About Bayville Golf Carts - Your Premier Bayville area Golf Cart Dealer"
-        description="Learn about Bayville Golf Carts, New Jersey's trusted golf cart dealer serving Bayville area with premium DENAGO and EVOLUTION vehicles at 385 Atlantic City Blvd, Bayville, NJ 08721."
-        keywords="Bayville golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer, Bayville NJ"
-        canonicalUrl="https://bayvillegolfcarts.com/about"
+        title="About Union Golf Carts - Your Premier Union County area Golf Cart Dealer"
+        description="Learn about Union Golf Carts, New Jersey's trusted golf cart dealer serving Union County area with premium DENAGO and EVOLUTION vehicles at 385 Atlantic City Blvd, Union County, NJ 08721."
+        keywords="Union County golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer, Union County NJ"
+        canonicalUrl="https://uniongolfcarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
         ogType="website"
       />
@@ -159,7 +159,7 @@ export default function NewAboutPage() {
                     allowFullScreen
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    title="Bayville, New Jersey Service Area Map"
+                    title="Union County, New Jersey Service Area Map"
                   ></iframe>
                 </div>
                 <div className="mt-6 text-center">
@@ -168,7 +168,7 @@ export default function NewAboutPage() {
                     <div className="bg-white p-4 rounded-lg shadow">
                       <h4 className="font-semibold text-theme-orange">Delaware Golf Carts</h4>
                       <p className="text-gray-600">Serving all Delaware counties</p>
-                      <p className="text-gray-700">1-844-844-6638</p>
+                      <p className="text-gray-700">1-908-555-0123</p>
                       <p className="text-gray-600">info@delawaregolfcarts.com</p>
                     </div>
                   </div>
@@ -307,9 +307,9 @@ export default function NewAboutPage() {
                   Contact Us Today
                 </Button>
               </Link>
-              <a href="tel:1-844-844-6638">
+              <a href="tel:1-908-555-0123">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
-                  Call 1-844-844-6638
+                  Call 1-908-555-0123
                 </Button>
               </a>
             </div>
@@ -326,7 +326,7 @@ export default function NewAboutPage() {
                   <CardTitle>Call Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-orange mb-2">1-844-844-6638</p>
+                  <p className="text-2xl font-bold text-theme-orange mb-2">1-908-555-0123</p>
                   <p className="text-gray-600">Available 7 days a week</p>
                 </CardContent>
               </Card>
@@ -337,7 +337,7 @@ export default function NewAboutPage() {
                   <CardTitle>Email Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-lg font-medium text-theme-orange mb-2">info@bayvillegolfcarts.com</p>
+                  <p className="text-lg font-medium text-theme-orange mb-2">info@uniongolfcarts.com</p>
                   <p className="text-sm text-theme-orange">bayvillegolfcarts@gmail.com</p>
                   <p className="text-gray-600">Quick response guaranteed</p>
                 </CardContent>

@@ -16,7 +16,7 @@ interface SEOHeadProps {
 export default function SEOHead({ 
   title, 
   description, 
-  keywords = "golf carts Bayville NJ, electric golf carts New Jersey, DENAGO golf carts, EVOLUTION golf carts, golf cart sales Ocean County, golf cart service Bayville, golf cart rentals NJ", 
+  keywords = "golf carts Union County NJ, electric golf carts New Jersey, DENAGO golf carts, EVOLUTION golf carts, golf cart sales Union County, golf cart service Union County, golf cart rentals NJ", 
   canonicalUrl,
   townName,
   ogImage,
@@ -27,7 +27,7 @@ export default function SEOHead({
 }: SEOHeadProps) {
   
   // Choose OG image: hero background > provided ogImage > fallback to logo
-  const finalOgImage = heroBackgroundImage || ogImage || "/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey_1756238390938.jpeg";
+  const finalOgImage = heroBackgroundImage || ogImage || "/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey_1756238390938.jpeg";
   
   useEffect(() => {
     // Set page title
@@ -69,7 +69,7 @@ export default function SEOHead({
     // Basic Meta Tags
     updateMetaTag("description", description);
     updateMetaTag("keywords", keywords);
-    updateMetaTag("author", "Bayville Golf Carts");
+    updateMetaTag("author", "Union Golf Carts");
     updateMetaTag("robots", "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1");
     updateMetaTag("googlebot", "index, follow");
     updateMetaTag("bingbot", "index, follow");
@@ -80,9 +80,9 @@ export default function SEOHead({
     
     // Geo Meta Tags
     updateMetaTag("geo.region", "US-NJ");
-    updateMetaTag("geo.placename", townName || "Bayville, New Jersey");
-    updateMetaTag("geo.position", "39.9106;-74.1569");
-    updateMetaTag("ICBM", "39.9106, -74.1569");
+    updateMetaTag("geo.placename", townName || "Union County, New Jersey");
+    updateMetaTag("geo.position", "40.6639;-74.3073");
+    updateMetaTag("ICBM", "40.6639, -74.3073");
 
     // Canonical & Alternate Links
     if (canonicalUrl) {
@@ -96,14 +96,14 @@ export default function SEOHead({
     updateMetaTag("og:type", ogType, true);
     updateMetaTag("og:title", title, true);
     updateMetaTag("og:description", description, true);
-    updateMetaTag("og:site_name", "Bayville Golf Carts", true);
-    updateMetaTag("og:image", `https://bayvillegolfcarts.com${finalOgImage}`, true);
+    updateMetaTag("og:site_name", "Union Golf Carts", true);
+    updateMetaTag("og:image", `https://uniongolfcarts.com${finalOgImage}`, true);
     updateMetaTag("og:image:width", ogImageWidth, true);
     updateMetaTag("og:image:height", ogImageHeight, true);
     updateMetaTag("og:image:type", finalOgImage.endsWith('.png') ? 'image/png' : 'image/jpeg', true);
-    updateMetaTag("og:image:alt", `${title} - Bayville Golf Carts`, true);
-    updateMetaTag("og:image:secure_url", `https://bayvillegolfcarts.com${finalOgImage}`, true);
-    updateMetaTag("article:publisher", "https://www.facebook.com/bayvillegolfcarts/", true);
+    updateMetaTag("og:image:alt", `${title} - Union Golf Carts`, true);
+    updateMetaTag("og:image:secure_url", `https://uniongolfcarts.com${finalOgImage}`, true);
+    updateMetaTag("article:publisher", "https://www.facebook.com/uniongolfcarts/", true);
     updateMetaTag("article:modified_time", new Date().toISOString(), true);
     updateMetaTag("article:published_time", "2025-01-23T00:00:00-05:00", true);
     if (canonicalUrl) {
@@ -112,20 +112,20 @@ export default function SEOHead({
 
     // Twitter Card Meta Tags
     updateMetaTag("twitter:card", "summary_large_image");
-    updateMetaTag("twitter:site", "@BayvilleGolfCarts");
-    updateMetaTag("twitter:creator", "@BayvilleGolfCarts");
+    updateMetaTag("twitter:site", "@Union CountyGolfCarts");
+    updateMetaTag("twitter:creator", "@Union CountyGolfCarts");
     updateMetaTag("twitter:title", title);
     updateMetaTag("twitter:description", description);
-    updateMetaTag("twitter:image", `https://bayvillegolfcarts.com${finalOgImage}`);
-    updateMetaTag("twitter:image:alt", `${title} - Bayville Golf Carts`);
-    updateMetaTag("twitter:domain", "bayvillegolfcarts.com");
+    updateMetaTag("twitter:image", `https://uniongolfcarts.com${finalOgImage}`);
+    updateMetaTag("twitter:image:alt", `${title} - Union Golf Carts`);
+    updateMetaTag("twitter:domain", "uniongolfcarts.com");
 
     // Mobile & App Meta Tags
     updateMetaTag("mobile-web-app-capable", "yes");
     updateMetaTag("apple-mobile-web-app-capable", "yes");
     updateMetaTag("apple-mobile-web-app-status-bar-style", "black-translucent");
-    updateMetaTag("apple-mobile-web-app-title", "Bayville Golf Carts");
-    updateMetaTag("application-name", "Bayville Golf Carts");
+    updateMetaTag("apple-mobile-web-app-title", "Union Golf Carts");
+    updateMetaTag("application-name", "Union Golf Carts");
     updateMetaTag("theme-color", "#0e2e55");
     updateMetaTag("msapplication-TileColor", "#0e2e55");
     updateMetaTag("msapplication-TileImage", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png");
@@ -134,12 +134,12 @@ export default function SEOHead({
     updateMetaTag("google-site-verification", "G-DTDH7LVGPN");
 
     // Business Meta Tags
-    updateMetaTag("contact", "info@bayvillegolfcarts.com");
-    updateMetaTag("copyright", "© 2025 Bayville Golf Carts");
-    updateMetaTag("reply-to", "info@bayvillegolfcarts.com");
-    updateMetaTag("owner", "Bayville Golf Carts");
-    updateMetaTag("telephone", "+18448446638");
-    updateMetaTag("address", townName ? `${townName}, NJ, United States` : "Bayville, NJ 08721, United States");
+    updateMetaTag("contact", "info@uniongolfcarts.com");
+    updateMetaTag("copyright", "© 2025 Union Golf Carts");
+    updateMetaTag("reply-to", "info@uniongolfcarts.com");
+    updateMetaTag("owner", "Union Golf Carts");
+    updateMetaTag("telephone", "+19085550123");
+    updateMetaTag("address", townName ? `${townName}, NJ, United States` : "Union County, NJ 08721, United States");
 
     // Additional SEO Meta Tags
     updateMetaTag("referrer", "no-referrer-when-downgrade");
@@ -148,7 +148,7 @@ export default function SEOHead({
 
     // Pinterest Specific
     updateMetaTag("pinterest-rich-pin", "true");
-    updateMetaTag("og:see_also", "https://www.pinterest.com/bayvillegolfcarts/", true);
+    updateMetaTag("og:see_also", "https://www.pinterest.com/uniongolfcarts/", true);
 
     // Set favicon and icons
     updateLinkTag("icon", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png", { type: "image/png", sizes: "32x32" });
@@ -156,7 +156,7 @@ export default function SEOHead({
     updateLinkTag("mask-icon", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png", { color: "#0e2e55" });
 
     // Social Media Profile Links
-    updateLinkTag("me", "https://www.facebook.com/bayvillegolfcarts/");
+    updateLinkTag("me", "https://www.facebook.com/uniongolfcarts/");
     
     // Preconnect for Performance
     const preconnectExists = document.querySelector('link[rel="preconnect"][href="https://fonts.googleapis.com"]');
@@ -171,7 +171,7 @@ export default function SEOHead({
     const structuredData = townName ? {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": `Bayville Golf Carts - ${townName}`,
+      "name": `Union Golf Carts - ${townName}`,
       "description": description,
       "address": {
         "@type": "PostalAddress",
@@ -179,17 +179,17 @@ export default function SEOHead({
         "addressRegion": "NJ",
         "addressCountry": "US"
       },
-      "telephone": "+1-844-844-6638",
-      "email": "info@bayvillegolfcarts.com",
+      "telephone": "+1-908-555-0123",
+      "email": "info@uniongolfcarts.com",
       "url": canonicalUrl,
-      "logo": "https://bayvillegolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
-      "image": `https://bayvillegolfcarts.com${finalOgImage}`,
+      "logo": "https://uniongolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
+      "image": `https://uniongolfcarts.com${finalOgImage}`,
       "serviceArea": {
         "@type": "GeoCircle",
         "geoMidpoint": {
           "@type": "GeoCoordinates",
-          "latitude": "39.9106",
-          "longitude": "-74.1569"
+          "latitude": "40.6639",
+          "longitude": "-74.3073"
         },
         "geoRadius": "50000"
       },
@@ -236,31 +236,31 @@ export default function SEOHead({
       },
       "priceRange": "$$",
       "sameAs": [
-        "https://www.facebook.com/bayvillegolfcarts/",
-        "https://twitter.com/BayvilleGolfCarts",
-        "https://www.pinterest.com/bayvillegolfcarts/"
+        "https://www.facebook.com/uniongolfcarts/",
+        "https://twitter.com/Union CountyGolfCarts",
+        "https://www.pinterest.com/uniongolfcarts/"
       ]
     } : {
       "@context": "https://schema.org",
       "@type": "AutomotiveBusiness",
-      "name": "Bayville Golf Carts",
-      "image": `https://bayvillegolfcarts.com${finalOgImage}`,
-      "url": canonicalUrl || "https://bayvillegolfcarts.com",
-      "telephone": "+1-844-844-6638",
-      "email": "info@bayvillegolfcarts.com",
+      "name": "Union Golf Carts",
+      "image": `https://uniongolfcarts.com${finalOgImage}`,
+      "url": canonicalUrl || "https://uniongolfcarts.com",
+      "telephone": "+1-908-555-0123",
+      "email": "info@uniongolfcarts.com",
       "priceRange": "$$",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "Bayville",
-        "addressLocality": "Bayville",
+        "streetAddress": "Union County",
+        "addressLocality": "Union County",
         "addressRegion": "NJ",
         "postalCode": "08721",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 39.9106,
-        "longitude": -74.1569
+        "latitude": 40.6639,
+        "longitude": -74.3073
       },
       "openingHoursSpecification": [{
         "@type": "OpeningHoursSpecification",
@@ -269,9 +269,9 @@ export default function SEOHead({
         "closes": "18:00"
       }],
       "sameAs": [
-        "https://www.facebook.com/bayvillegolfcarts/",
-        "https://twitter.com/BayvilleGolfCarts",
-        "https://www.pinterest.com/bayvillegolfcarts/"
+        "https://www.facebook.com/uniongolfcarts/",
+        "https://twitter.com/Union CountyGolfCarts",
+        "https://www.pinterest.com/uniongolfcarts/"
       ]
     };
 

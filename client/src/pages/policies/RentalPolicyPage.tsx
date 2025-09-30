@@ -6,9 +6,9 @@ export default function RentalPolicyPage() {
     <>
       <SEOHead 
         title="Rental Policy"
-        description="Complete golf cart rental policy for Bayville Golf Carts with requirements, responsibilities, insurance and terms for New Jersey golf cart rentals. Call 1-844-844-6638."
-        keywords="rental policy, golf cart rental, Bayville NJ rentals, New Jersey golf cart rental policy"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
+        description="Complete golf cart rental policy for Union Golf Carts with requirements, responsibilities, insurance and terms for New Jersey golf cart rentals. Call 1-908-555-0123."
+        keywords="rental policy, golf cart rental, Union County NJ rentals, New Jersey golf cart rental policy"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 3_1756238390939.jpeg"
       />
       
       {/* Hero Section */}
@@ -18,7 +18,7 @@ export default function RentalPolicyPage() {
             Rental Policy
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Complete golf cart rental terms, requirements, and responsibilities for Bayville, New Jersey.
+            Complete golf cart rental terms, requirements, and responsibilities for Union County, New Jersey.
           </p>
         </div>
       </section>
@@ -154,7 +154,7 @@ export default function RentalPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Accidents</h3>
               <ul className="list-disc pl-6 mb-6">
                 <li>Contact 911 if anyone is injured</li>
-                <li>Call Lackawanna County Golf Carts immediately: 1-844-844-6638</li>
+                <li>Call Lackawanna County Golf Carts immediately: 1-908-555-0123</li>
                 <li>Do not admit fault or make statements about the incident</li>
                 <li>Take photos of damage and scene if safe to do so</li>
                 <li>Obtain contact information from other parties involved</li>
@@ -163,7 +163,7 @@ export default function RentalPolicyPage() {
 
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Breakdowns</h3>
               <ul className="list-disc pl-6 mb-6">
-                <li>Contact our 24/7 support line: 1-844-844-6638</li>
+                <li>Contact our 24/7 support line: 1-908-555-0123</li>
                 <li>Provide location and description of problem</li>
                 <li>Do not attempt repairs yourself</li>
                 <li>Replacement golf cart provided when possible</li>
@@ -174,10 +174,10 @@ export default function RentalPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Rental Department</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@bayvillegolfcarts.com</p>
-                <p className="mb-2">Phone: 1-844-844-6638 (24/7 Support)</p>
+                <p className="mb-2">Email: info@uniongolfcarts.com</p>
+                <p className="mb-2">Phone: 1-908-555-0123 (24/7 Support)</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
-                <p>Website: bayvillegolfcarts.com</p>
+                <p>Website: uniongolfcarts.com</p>
               </div>
             </div>
           </div>

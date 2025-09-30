@@ -42,7 +42,7 @@ export default function LocationSchema({
         "name": `${municipalityName} ${municipalityType}`,
         "containedInPlace": {
           "@type": "AdministrativeArea",
-          "name": "Ocean County",
+          "name": "Union County",
           "containedInPlace": {
             "@type": "State",
             "name": "New Jersey"

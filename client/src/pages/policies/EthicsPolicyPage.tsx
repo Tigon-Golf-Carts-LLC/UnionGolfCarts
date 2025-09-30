@@ -6,9 +6,9 @@ export default function EthicsPolicyPage() {
     <>
       <SEOHead 
         title="Ethics Policy"
-        description="Learn about Bayville Golf Carts' code of ethics and business conduct standards for employees, customers and partners in New Jersey. Call 1-844-844-6638."
-        keywords="ethics policy, business ethics, Bayville golf carts, code of conduct New Jersey"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 1_1756238390938.jpeg"
+        description="Learn about Union Golf Carts' code of ethics and business conduct standards for employees, customers and partners in New Jersey. Call 1-908-555-0123."
+        keywords="ethics policy, business ethics, Union County golf carts, code of conduct New Jersey"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 1_1756238390938.jpeg"
       />
       
       {/* Hero Section */}
@@ -34,7 +34,7 @@ export default function EthicsPolicyPage() {
             <div className="prose max-w-none">
               <h2 className="text-2xl font-bold text-theme-primary mt-8 mb-4">Our Ethical Foundation</h2>
               <p className="mb-6">
-                Bayville Golf Carts operates with the highest standards of integrity, honesty, 
+                Union Golf Carts operates with the highest standards of integrity, honesty, 
                 and ethical behavior. Our commitment to ethical business practices guides every 
                 interaction with customers, employees, suppliers, and the New Jersey communities we serve.
               </p>
@@ -241,10 +241,10 @@ export default function EthicsPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Ethics and Compliance</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
-                <p className="mb-2">Email: info@bayvillegolfcarts.com (Confidential Ethics Reports)</p>
-                <p className="mb-2">Phone: 1-844-844-6638</p>
+                <p className="mb-2">Email: info@uniongolfcarts.com (Confidential Ethics Reports)</p>
+                <p className="mb-2">Phone: 1-908-555-0123</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
-                <p className="mb-2">Website: bayvillegolfcarts.com</p>
+                <p className="mb-2">Website: uniongolfcarts.com</p>
                 <p>Confidential and anonymous reporting available</p>
               </div>
             </div>

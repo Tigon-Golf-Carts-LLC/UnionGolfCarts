@@ -10,9 +10,9 @@ export default function EvolutionD5Maverick4PlusPage() {
       price="$9,995"
       image={evolutionD5Maverick4PlusImage}
       seoTitle="EVOLUTION D5 MAVERICK 4 PLUS"
-      seoDescription="Discover the EVOLUTION D5 MAVERICK 4 PLUS electric golf cart in Bayville, New Jersey - sport-oriented 4-passenger vehicle with enhanced performance and agility. Call 1-844-844-6638."
-      seoKeywords="EVOLUTION D5 MAVERICK 4 PLUS, sport golf cart, performance vehicle, Bayville, New Jersey"
-      canonicalUrl="https://bayvillegolfcarts.com/vehicles/evolution-d5-maverick-4-plus"
+      seoDescription="Discover the EVOLUTION D5 MAVERICK 4 PLUS electric golf cart in Union County, New Jersey - sport-oriented 4-passenger vehicle with enhanced performance and agility. Call 1-844-844-6638."
+      seoKeywords="EVOLUTION D5 MAVERICK 4 PLUS, sport golf cart, performance vehicle, Union County, New Jersey"
+      canonicalUrl="https://uniongolfcarts.com/vehicles/evolution-d5-maverick-4-plus"
       seats="4"
       range="42 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function EvolutionD5Maverick4PlusPage() {
         "Comfortable Seating",
         "Reliable Power"
       ]}
-      description="Sport-oriented 4-passenger vehicle with enhanced performance and agility. The EVOLUTION D5 MAVERICK 4 PLUS combines sporty design with practical functionality for Bayville enthusiasts."
+      description="Sport-oriented 4-passenger vehicle with enhanced performance and agility. The EVOLUTION D5 MAVERICK 4 PLUS combines sporty design with practical functionality for Union County enthusiasts."
       tigoUrl="https://tigongolfcarts.com/evolution/d5-maverick/4-plus/"
     />
   );

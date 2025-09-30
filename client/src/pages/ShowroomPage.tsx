@@ -5,32 +5,33 @@ import { MapPin, Phone, Clock, Star, Facebook, ExternalLink, Youtube } from "luc
 import { Link } from "wouter";
 import SEOHead from "@/components/SEOHead";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
+import { UNION_COUNTY_LOCATIONS } from "@/data/unionCountyLocations";
 
 export default function ShowroomPage() {
   const locations = [
     {
-      name: "Bayville Golf Carts",
-      address: "Bayville, NJ 08721",
-      phone: "1-844-844-6638",
-      coordinates: "39.9127,-74.1627",
-      googleMapsUrl: "https://www.google.com/maps/search/Bayville+Golf+Carts+NJ",
+      name: "Union Golf Carts",
+      address: "Union County, NJ",
+      phone: "1-908-555-0123",
+      coordinates: "40.6639,-74.3073",
+      googleMapsUrl: "https://www.google.com/maps/search/Union+County+Golf+Carts+NJ",
       facebookUrl: "#",
       youtubeUrl: "#",
-      websiteUrl: "https://bayvillegolfcarts.com",
+      websiteUrl: "https://uniongolfcarts.com",
       reviewUrl: "#",
-      city: "Bayville",
+      city: "Union County",
       type: "physical"
     },
     {
-      name: "Bayville Golf Carts Service Center",
-      address: "Ocean County, NJ",
-      phone: "1-844-844-6638",
-      coordinates: "39.9127,-74.1627",
-      googleMapsUrl: "https://www.google.com/maps/search/Ocean+County+Golf+Cart+Service+NJ",
+      name: "Union Golf Carts Service Center",
+      address: "Union County, NJ",
+      phone: "1-908-555-0123",
+      coordinates: "40.6639,-74.3073",
+      googleMapsUrl: "https://www.google.com/maps/search/Union+County+Golf+Carts+Service+NJ",
       youtubeUrl: "#",
-      websiteUrl: "https://bayvillegolfcarts.com/services",
+      websiteUrl: "https://uniongolfcarts.com/services",
       reviewUrl: "#",
-      city: "Ocean County",
+      city: "Union County",
       type: "service"
     }
   ];
@@ -38,11 +39,11 @@ export default function ShowroomPage() {
   return (
     <>
       <SEOHead 
-        title="Bayville Golf Carts New Jersey Showroom"
-        description="Visit Bayville Golf Carts, New Jersey's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Bayville area municipalities. Call 1-844-844-6638."
-        keywords="Bayville golf carts showroom, golf cart dealership New Jersey, DENAGO EVOLUTION Bayville, New Jersey golf cart sales, Bayville NJ"
-        canonicalUrl="https://bayvillegolfcarts.com/showroom"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 1_1756238390938.jpeg"
+        title="Union Golf Carts New Jersey Showroom"
+        description="Visit Union Golf Carts, New Jersey's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Union County area municipalities. Call 1-908-555-0123."
+        keywords="Union County golf carts showroom, golf cart dealership New Jersey, DENAGO EVOLUTION Union County, New Jersey golf cart sales, Union County NJ"
+        canonicalUrl="https://uniongolfcarts.com/showroom"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 1_1756238390938.jpeg"
         ogType="website"
       />
       <div className="min-h-screen bg-gray-50">
@@ -50,11 +51,11 @@ export default function ShowroomPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("showroom")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            Bayville Golf Carts New Jersey Showroom
+            Union Golf Carts New Jersey Showroom
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
             Visit our premier New Jersey showroom featuring the complete lineup of DENAGO and EVOLUTION electric vehicles. 
-            Serving all Bayville area municipalities from Bayville to Seaside Heights.
+            Serving all Union County area municipalities from Union County to Summit.
           </p>
           <div className="flex justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
@@ -70,7 +71,7 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto">
           <div className="text-center mb-12">
             <h2 className="text-4xl font-bold mb-4 text-theme-primary">Our Locations</h2>
-            <p className="text-xl text-gray-600">Serving all of Bayville area with expert golf cart sales and service</p>
+            <p className="text-xl text-gray-600">Serving all of Union County area with expert golf cart sales and service</p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-8">
@@ -234,12 +235,12 @@ export default function ShowroomPage() {
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">Areas We Serve</h2>
           <p className="text-xl text-gray-600 mb-8">
-            We proudly serve customers throughout all Sussex County municipalities and surrounding Delaware areas
+            We proudly serve customers throughout all Union County municipalities across New Jersey
           </p>
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 text-gray-700">
-            {SUSSEX_COUNTY_MUNICIPALITIES.map((municipality, index) => (
-              <Link key={index} href={municipality.url}>
+            {UNION_COUNTY_LOCATIONS.map((municipality) => (
+              <Link key={municipality.slug} href={municipality.url}>
                 <div className="bg-white p-4 rounded-lg shadow-sm hover:shadow-md transition-shadow cursor-pointer border border-gray-200 hover:border-theme-orange">
                   <div className="font-medium text-theme-primary hover:text-theme-orange transition-colors">
                     {municipality.name}
@@ -254,10 +255,10 @@ export default function ShowroomPage() {
 
           <div className="mt-8 text-center">
             <p className="text-gray-600 mb-4">
-              Serving all of Sussex County including towns, cities, and surrounding Delaware communities
+              Serving all of Union County including Elizabeth, Westfield, Summit, Plainfield, and all 24 municipalities
             </p>
             <Link href="/contact">
-              <Button className="bg-theme-orange hover:bg-orange-600 text-white">
+              <Button className="bg-blue-600 hover:bg-blue-700 text-white">
                 Contact Us for Service in Your Area
               </Button>
             </Link>
@@ -269,10 +270,10 @@ export default function ShowroomPage() {
       <section className="py-16 px-4 bg-theme-primary text-white">
         <div className="max-w-4xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-6">
-            Ready to Visit Our Showroom?
+            Ready to Explore Our Inventory?
           </h2>
           <p className="text-xl mb-8">
-            Visit our TIGON Golf Carts showroom in Dover, DE, or call us to see our full inventory of DENAGO and EVOLUTION golf carts.
+            Contact Union Golf Carts today to see our full inventory of DENAGO and EVOLUTION golf carts serving all of Union County, New Jersey.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
@@ -280,7 +281,7 @@ export default function ShowroomPage() {
                 Schedule Visit
               </Button>
             </Link>
-            <a href="tel:1-844-844-6638">
+            <a href="tel:1-908-555-0123">
               <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100">
                 <Phone className="w-5 h-5 mr-2" />
                 Call Today

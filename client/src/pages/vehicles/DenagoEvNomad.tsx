@@ -13,9 +13,9 @@ export default function DenagoEvNomad() {
       <SEOHead 
         title="EV NOMAD"
         description="Discover the DENAGO EV NOMAD designed for outdoor adventures and off-road capability with perfect features for camping and recreational activities. Call 1-844-844-6638."
-        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Bayville NJ"
-        canonicalUrl="https://bayvillegolfcarts.com/vehicles/denago-ev-nomad"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 4_1756238390939.jpeg"
+        keywords="DENAGO EV NOMAD, adventure electric vehicle, off-road golf cart, outdoor recreation, DENAGO dealer Union County NJ"
+        canonicalUrl="https://uniongolfcarts.com/vehicles/denago-ev-nomad"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 4_1756238390939.jpeg"
         ogType="product"
       />
       

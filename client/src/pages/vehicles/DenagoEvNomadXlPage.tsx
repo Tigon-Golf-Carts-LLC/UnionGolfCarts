@@ -10,9 +10,9 @@ export default function DenagoEvNomadXlPage() {
       price="$8,495"
       image={denagoEvNomadXLImage}
       seoTitle="DENAGO EV NOMAD XL"
-      seoDescription="Experience the DENAGO EV NOMAD XL electric golf cart in Bayville, New Jersey - extended range premium off-road package with enhanced cargo space. Call 1-844-844-6638."
-      seoKeywords="DENAGO EV NOMAD XL, extended range golf cart, premium off-road, Bayville, New Jersey"
-      canonicalUrl="https://bayvillegolfcarts.com/vehicles/denago-ev-nomad-xl"
+      seoDescription="Experience the DENAGO EV NOMAD XL electric golf cart in Union County, New Jersey - extended range premium off-road package with enhanced cargo space. Call 1-844-844-6638."
+      seoKeywords="DENAGO EV NOMAD XL, extended range golf cart, premium off-road, Union County, New Jersey"
+      canonicalUrl="https://uniongolfcarts.com/vehicles/denago-ev-nomad-xl"
       seats="4"
       range="55 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function DenagoEvNomadXlPage() {
         "Advanced Battery System",
         "Premium Interior"
       ]}
-      description="Extended range and premium off-road capabilities for serious adventurers. The DENAGO EV NOMAD XL offers enhanced cargo space and all-weather protection for Bayville expeditions."
+      description="Extended range and premium off-road capabilities for serious adventurers. The DENAGO EV NOMAD XL offers enhanced cargo space and all-weather protection for Union County expeditions."
       tigoUrl="https://tigongolfcarts.com/denago-ev/nomad-xl/"
     />
   );

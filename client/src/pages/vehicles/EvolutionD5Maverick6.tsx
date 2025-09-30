@@ -12,8 +12,8 @@ export default function EvolutionD5Maverick6() {
       <SEOHead 
         title="Maverick 6"
         description="Discover the EVOLUTION Maverick 6 perfect for family outings with reliable 6-passenger seating and proven performance for group transportation. Call 1-844-844-6638."
-        keywords="EVOLUTION D5 Maverick 6, 6-passenger golf cart, family golf cart, group transportation, EVOLUTION dealer Bayville"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
+        keywords="EVOLUTION D5 Maverick 6, 6-passenger golf cart, family golf cart, group transportation, EVOLUTION dealer Union County"
+        heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 3_1756238390939.jpeg"
       />
       
       <div className="min-h-screen bg-gradient-to-b from-gray-50 to-white">

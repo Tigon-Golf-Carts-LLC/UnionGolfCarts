@@ -10,9 +10,9 @@ export default function DenagoEvCityPage() {
       price="$15,000"
       image={denagoEvCityImage}
       seoTitle="DENAGO EV CITY"
-      seoDescription="Discover the DENAGO EV CITY electric golf cart in Bayville, New Jersey with street legal ready urban mobility and efficient performance. Call 1-844-844-6638."
-      seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Bayville NJ, New Jersey, electric vehicle"
-      canonicalUrl="https://bayvillegolfcarts.com/vehicles/denago-ev-city"
+      seoDescription="Discover the DENAGO EV CITY electric golf cart in Union County, New Jersey with street legal ready urban mobility and efficient performance. Call 1-844-844-6638."
+      seoKeywords="DENAGO EV CITY, urban electric golf cart, street legal golf cart, Union County NJ, New Jersey, electric vehicle"
+      canonicalUrl="https://uniongolfcarts.com/vehicles/denago-ev-city"
       seats="2"
       range="40 miles"
       topSpeed="25 mph"
@@ -27,7 +27,7 @@ export default function DenagoEvCityPage() {
         "Digital Display",
         "Comfortable Seating"
       ]}
-      description="Urban mobility redefined with sleek design and efficient performance. The DENAGO EV CITY is built for street legal operation with premium features perfect for Bayville's urban environments."
+      description="Urban mobility redefined with sleek design and efficient performance. The DENAGO EV CITY is built for street legal operation with premium features perfect for Union County's urban environments."
       tigoUrl="https://tigongolfcarts.com/denago-ev/city/"
     />
   );

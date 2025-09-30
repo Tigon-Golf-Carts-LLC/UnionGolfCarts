@@ -38,7 +38,7 @@ export default function OfferSchema({
     telephone: "1-844-844-6638",
     email: "info@bayvillegolfcarts.com"
   },
-  eligibleRegion = "Ocean County, NJ",
+  eligibleRegion = "Union County, NJ",
   priceSpecification = []
 }: OfferSchemaProps) {
   useEffect(() => {
