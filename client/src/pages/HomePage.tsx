@@ -10,7 +10,7 @@ import BrandsSection from "@/components/BrandsSection";
 import OrganizationSchema from "@/components/OrganizationSchema";
 import SEOHead from "@/components/SEOHead";
 import AllSchemas from "@/components/schema/AllSchemas";
-import { BAYVILLE_AREA_LOCATIONS_LIST, type Municipality } from "@/data/allOceanCountyMunicipalities";
+import { UNION_COUNTY_LOCATIONS_LIST, type Municipality } from "@/data/unionCountyLocations";
 import { getHeroBackgroundStyle } from "@/utils/backgroundImages";
 
 export default function HomePage() {
@@ -24,38 +24,37 @@ export default function HomePage() {
     <div className="min-h-screen">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="Bayville Golf Carts - Bayville area Premier Dealership"
-        description="Get premium electric golf carts from Evolution and Denago at Bayville's premier dealership with expert sales, service, and rental solutions. Call 1-844-844-6638."
-        keywords="golf carts Bayville NJ, electric golf carts Bayville, Denago golf carts New Jersey, Evolution golf carts NJ, Bayville golf cart sales service rentals, Toms River Seaside Heights"
-        canonicalUrl="https://bayvillegolfcarts.com/"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey_1756238390938.jpeg"
+        title="Union Golf Carts - Union County, New Jersey's Premier Dealership"
+        description="Get premium electric golf carts from Evolution and Denago serving all of Union County, NJ with expert sales, service, and rental solutions. Call 1-908-555-0123."
+        keywords="golf carts Union County NJ, electric golf carts New Jersey, Denago golf carts Union County, Evolution golf carts NJ, Union golf cart sales service rentals, Elizabeth Westfield Summit Linden"
+        canonicalUrl="https://uniongolfcarts.com/"
         ogType="website"
       />
       <AllSchemas 
         pageType="home" 
         pageData={{
-          title: "Bayville Golf Carts - Bayville area Premier Dealership",
-          description: "Get premium electric golf carts from Evolution and Denago at Bayville's premier dealership with expert sales, service, and rental solutions.",
-          url: "https://bayvillegolfcarts.com/",
-          breadcrumbs: [{ name: "Home", url: "https://bayvillegolfcarts.com/" }],
+          title: "Union Golf Carts - Union County, New Jersey's Premier Dealership",
+          description: "Get premium electric golf carts from Evolution and Denago serving all of Union County, NJ with expert sales, service, and rental solutions.",
+          url: "https://uniongolfcarts.com/",
+          breadcrumbs: [{ name: "Home", url: "https://uniongolfcarts.com/" }],
           reviews: [
             {
               author: "John Smith",
-              reviewBody: "Excellent service and quality golf carts. The team at Bayville Golf Carts helped me find the perfect cart for my needs in Bayville area.",
+              reviewBody: "Excellent service and quality golf carts. The team at Union Golf Carts helped me find the perfect cart for my needs in Elizabeth.",
               reviewRating: 5,
               datePublished: "2025-01-15",
               headline: "Outstanding service and selection"
             },
             {
               author: "Maria Garcia",
-              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in New Jersey.",
+              reviewBody: "Professional staff and great prices. Highly recommend for anyone looking for golf carts in Union County, New Jersey.",
               reviewRating: 5,
               datePublished: "2025-01-20",
               headline: "Professional and affordable"
             },
             {
               author: "David Johnson",
-              reviewBody: "Fast delivery and excellent customer support. The Evolution cart I purchased works perfectly.",
+              reviewBody: "Fast delivery and excellent customer support. The Evolution cart I purchased works perfectly for my Westfield neighborhood.",
               reviewRating: 4,
               datePublished: "2025-01-22",
               headline: "Great customer support"
@@ -69,21 +68,21 @@ export default function HomePage() {
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <h1 className="text-5xl font-bold mb-6 leading-tight">
-                Bayville Golf Carts - Bayville area Premier Dealership
+                Union Golf Carts - Union County's Premier Dealership
               </h1>
               <p className="text-xl mb-8 text-gray-100">
-                Serving all Bayville area communities with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions from Bayville to Seaside Heights. 
-                Serving Berkeley Township, Toms River, Beachwood, and all Bayville area towns and communities throughout New Jersey.
+                Serving all Union County communities with premium electric golf carts from Evolution and Denago. Professional sales, service, and rental solutions throughout Union County, NJ.
+                Serving Elizabeth, Westfield, Summit, Linden, Plainfield, and all Union County municipalities.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/inventory" className="w-full sm:w-auto">
-                  <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white w-full sm:w-auto">
+                  <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white w-full sm:w-auto">
                     View Inventory
                   </Button>
                 </Link>
-                <a href="tel:1-844-844-6638">
+                <a href="tel:1-908-555-0123">
                   <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900 w-full sm:w-auto">
-                    Call Now 1-844-844-6638
+                    Call Now 1-908-555-0123
                   </Button>
                 </a>
               </div>
@@ -103,11 +102,11 @@ export default function HomePage() {
       <section className="py-16 px-4 bg-gray-50">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Why Choose Bayville Golf Carts?
+            Why Choose Union Golf Carts?
           </h2>
           <p className="text-xl text-gray-600 mb-12 max-w-3xl mx-auto">
             We're more than just a dealership - we're your partner in golf cart ownership 
-            with comprehensive services and unmatched expertise.
+            with comprehensive services and unmatched expertise throughout Union County.
           </p>
           
           <div className="grid md:grid-cols-4 gap-8">
@@ -379,18 +378,18 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Ocean County Municipalities Section */}
+      {/* Union County Municipalities Section */}
       <section className="py-16 px-4 bg-white">
         <div className="max-w-7xl mx-auto text-center">
           <h2 className="text-4xl font-bold mb-4 text-gray-900">
-            Golf Carts for Every Bayville area Municipality
+            Golf Carts for Every Union County Municipality
           </h2>
           <p className="text-xl text-gray-600 mb-12">
-            Professional golf cart services delivered to your town or city throughout Bayville, New Jersey
+            Professional golf cart services delivered to your town or city throughout Union County, New Jersey
           </p>
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-3 mb-12">
-            {/* Complete Ocean County Municipality List - dynamically generated */}
-            {BAYVILLE_AREA_LOCATIONS_LIST.slice(0, 24).map((municipality: Municipality) => (
+            {/* Complete Union County Municipality List - dynamically generated */}
+            {UNION_COUNTY_LOCATIONS_LIST.map((municipality: Municipality) => (
               <Link 
                 key={municipality.slug} 
                 href={municipality.url} 
@@ -404,8 +403,13 @@ export default function HomePage() {
           </div>
           
           <p className="text-gray-600 mb-8">
-            Serving all {BAYVILLE_AREA_LOCATIONS_LIST.length} Bayville area municipalities! Professional golf cart sales, service, and rentals delivered throughout Bayville, New Jersey.
+            Serving all {UNION_COUNTY_LOCATIONS_LIST.length} Union County municipalities! Professional golf cart sales, service, and rentals delivered throughout Union County, New Jersey.
           </p>
+          <Link href="/union-county-new-jersey">
+            <Button className="bg-blue-600 hover:bg-blue-700 text-white">
+              Explore All Union County Towns →
+            </Button>
+          </Link>
         </div>
       </section>
 
@@ -421,24 +425,24 @@ export default function HomePage() {
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Toms River Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Toms River, Beachwood, Pine Beach and surrounding areas</p>
-              <p className="text-theme-orange font-semibold">Central Bayville area</p>
+              <MapPin className="w-8 h-8 text-blue-600 mx-auto mb-3" />
+              <h3 className="font-semibold text-gray-900 mb-2">Eastern Union County</h3>
+              <p className="text-sm text-gray-600 mb-2">Elizabeth, Linden, Roselle, and surrounding municipalities</p>
+              <p className="text-blue-600 font-semibold">Major City Centers</p>
             </div>
             
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Seaside Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Seaside Heights, Seaside Park, and coastal communities</p>
-              <p className="text-theme-orange font-semibold">Shore Communities</p>
+              <MapPin className="w-8 h-8 text-blue-600 mx-auto mb-3" />
+              <h3 className="font-semibold text-gray-900 mb-2">Western Union County</h3>
+              <p className="text-sm text-gray-600 mb-2">Westfield, Summit, Berkeley Heights, and neighboring towns</p>
+              <p className="text-blue-600 font-semibold">Premium Communities</p>
             </div>
 
             <div className="bg-white p-6 rounded-lg shadow-sm text-center">
-              <MapPin className="w-8 h-8 text-theme-orange mx-auto mb-3" />
-              <h3 className="font-semibold text-gray-900 mb-2">Barnegat Bay Area</h3>
-              <p className="text-sm text-gray-600 mb-2">Barnegat, Lacey Township, and southern Bayville area</p>
-              <p className="text-theme-orange font-semibold">Southern Bayville area</p>
+              <MapPin className="w-8 h-8 text-blue-600 mx-auto mb-3" />
+              <h3 className="font-semibold text-gray-900 mb-2">Central Union County</h3>
+              <p className="text-sm text-gray-600 mb-2">Plainfield, Scotch Plains, Cranford, and central areas</p>
+              <p className="text-blue-600 font-semibold">Growing Municipalities</p>
             </div>
           </div>
 

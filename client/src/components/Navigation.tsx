@@ -9,6 +9,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
+import { UNION_COUNTY_LOCATIONS } from "@/data/unionCountyLocations";
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -16,10 +17,10 @@ export default function Navigation() {
 
   const navItems = [
     { path: "/", label: "Home" },
-    { path: "/inventory", label: "Inventory" },
+    { path: "/union-county-new-jersey", label: "Union County" },
+    { path: "/inventory", label: "Sales" },
     { path: "/rentals", label: "Rentals" },
-    { path: "/services", label: "Services" },
-    { path: "/showroom", label: "Showroom" },
+    { path: "/services", label: "Service" },
     { path: "/contact", label: "Contact" },
   ];
 
@@ -33,17 +34,10 @@ export default function Navigation() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-24">
           <div className="flex items-center space-x-3">
-            <div className="rounded-lg">
-              <img 
-                src="/attached_assets/BAYVILLE GOLF CARTS_1756300900325.png" 
-                alt="Bayville Golf Carts Logo" 
-                className="h-20 w-20 object-contain"
-              />
-            </div>
             <Link href="/">
               <div className="cursor-pointer">
-                <div className="text-lg font-bold text-theme-primary" style={{lineHeight: '1.1'}}>
-                  BAYVILLE<br />
+                <div className="text-xl font-bold text-blue-600" style={{lineHeight: '1.1'}}>
+                  UNION<br />
                   GOLF CARTS
                 </div>
               </div>
@@ -67,28 +61,20 @@ export default function Navigation() {
                 </Link>
               ))}
               
-              {/* Areas Dropdown */}
+              {/* Municipalities Dropdown */}
               <DropdownMenu>
                 <DropdownMenuTrigger className="flex items-center px-3 py-2 text-sm font-medium text-gray-700 hover:text-gray-900 transition-colors">
-                  Areas
+                  Municipalities
                   <ChevronDown className="ml-1 h-4 w-4" />
                 </DropdownMenuTrigger>
-                <DropdownMenuContent align="end">
-                  <DropdownMenuItem asChild>
-                    <Link href="/toms-river-golf-carts" className="w-full">
-                      Toms River
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link href="/seaside-heights-golf-carts" className="w-full">
-                      Seaside Heights
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link href="/beachwood-golf-carts" className="w-full">
-                      Beachwood
-                    </Link>
-                  </DropdownMenuItem>
+                <DropdownMenuContent align="end" className="max-h-96 overflow-y-auto">
+                  {UNION_COUNTY_LOCATIONS.map((location) => (
+                    <DropdownMenuItem key={location.slug} asChild>
+                      <Link href={location.url} className="w-full">
+                        {location.name}
+                      </Link>
+                    </DropdownMenuItem>
+                  ))}
                 </DropdownMenuContent>
               </DropdownMenu>
               
@@ -119,9 +105,9 @@ export default function Navigation() {
             </div>
 
             <div className="flex items-center space-x-4">
-              <a href="tel:1-844-844-6638">
-                <Button className="bg-theme-orange hover:bg-orange-600 text-white px-4 py-2 text-sm font-medium">
-                  Call Now 1-844-844-6638
+              <a href="tel:1-908-555-0123">
+                <Button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 text-sm font-medium">
+                  Call 1-908-555-0123
                 </Button>
               </a>
             </div>
@@ -153,32 +139,30 @@ export default function Navigation() {
                     </Link>
                   ))}
                   
-                  {/* Mobile Areas Section */}
+                  {/* Mobile Municipalities Section */}
                   <div className="border-t pt-4">
                     <div className="text-sm font-semibold text-gray-500 uppercase tracking-wider mb-2">
-                      Areas
+                      Municipalities
                     </div>
-                    <Link
-                      href="/toms-river-golf-carts"
-                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      Toms River
-                    </Link>
-                    <Link
-                      href="/seaside-heights-golf-carts"
-                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      Seaside Heights
-                    </Link>
-                    <Link
-                      href="/beachwood-golf-carts"
-                      className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
-                      onClick={() => setIsMobileMenuOpen(false)}
-                    >
-                      Beachwood
-                    </Link>
+                    <div className="max-h-64 overflow-y-auto">
+                      {UNION_COUNTY_LOCATIONS.slice(0, 10).map((location) => (
+                        <Link
+                          key={location.slug}
+                          href={location.url}
+                          className="block px-3 py-2 text-base font-medium text-gray-700 hover:text-gray-900"
+                          onClick={() => setIsMobileMenuOpen(false)}
+                        >
+                          {location.name}
+                        </Link>
+                      ))}
+                      <Link
+                        href="/union-county-new-jersey"
+                        className="block px-3 py-2 text-base font-semibold text-blue-600 hover:text-blue-800"
+                        onClick={() => setIsMobileMenuOpen(false)}
+                      >
+                        View All Towns →
+                      </Link>
+                    </div>
                   </div>
                   
                   {/* Mobile About Section */}
@@ -210,9 +194,9 @@ export default function Navigation() {
                   </div>
                   
                   <div className="border-t pt-4 mt-4">
-                    <a href="tel:1-844-844-6638">
-                      <Button className="bg-theme-orange hover:bg-orange-600 text-white w-full">
-                        Call Now 1-844-844-6638
+                    <a href="tel:1-908-555-0123">
+                      <Button className="bg-blue-600 hover:bg-blue-700 text-white w-full">
+                        Call 1-908-555-0123
                       </Button>
                     </a>
                   </div>

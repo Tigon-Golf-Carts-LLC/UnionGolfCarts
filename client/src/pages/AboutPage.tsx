@@ -30,33 +30,32 @@ export default function AboutPage() {
   ];
 
   const milestones = [
-    { year: "2008", event: "Bayville Golf Carts founded in Ocean County" },
-    { year: "2010", event: "Became authorized EVOLUTION dealer" },
-    { year: "2013", event: "Expanded to serve all Ocean County municipalities" },
-    { year: "2016", event: "Added DENAGO to our brand portfolio" },
-    { year: "2019", event: "Opened expanded service center in Bayville" },
-    { year: "2024", event: "Reached 750+ satisfied customers across New Jersey" }
+    { year: "2010", event: "Union Golf Carts founded in Union County" },
+    { year: "2012", event: "Became authorized EVOLUTION dealer" },
+    { year: "2015", event: "Expanded to serve all Union County municipalities" },
+    { year: "2018", event: "Added DENAGO to our brand portfolio" },
+    { year: "2021", event: "Opened expanded service center in Union County" },
+    { year: "2024", event: "Reached 1000+ satisfied customers across Union County" }
   ];
 
   return (
     <div className="min-h-screen bg-white">
       {/* SEO and Schema Markup */}
       <SEOHead 
-        title="About Bayville Golf Carts"
-        description="Learn about Bayville Golf Carts, your trusted New Jersey golf cart dealership with expert team, authorized Denago and Evolution dealer services. Call 1-844-844-6638."
-        keywords="about Bayville Golf Carts, golf cart dealership New Jersey, Denago Evolution dealer, golf cart service team"
-        canonicalUrl="https://bayvillegolfcarts.com/about"
-        heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg"
+        title="About Union Golf Carts - Union County's Premier Golf Cart Dealer"
+        description="Learn about Union Golf Carts, your trusted Union County golf cart dealership with expert team, authorized Denago and Evolution dealer services. Call 1-908-555-0123."
+        keywords="about Union Golf Carts, golf cart dealership Union County NJ, Denago Evolution dealer, golf cart service team"
+        canonicalUrl="https://uniongolfcarts.com/about"
       />
       <AllSchemas 
         pageType="about" 
         pageData={{
-          title: "About Bayville Golf Carts",
-          description: "Learn about Bayville Golf Carts, your trusted New Jersey golf cart dealership with expert team, authorized Denago and Evolution dealer services.",
-          url: "https://bayvillegolfcarts.com/about",
+          title: "About Union Golf Carts",
+          description: "Learn about Union Golf Carts, your trusted Union County golf cart dealership with expert team, authorized Denago and Evolution dealer services.",
+          url: "https://uniongolfcarts.com/about",
           breadcrumbs: [
-            { name: "Home", url: "https://bayvillegolfcarts.com/" },
-            { name: "About", url: "https://bayvillegolfcarts.com/about" }
+            { name: "Home", url: "https://uniongolfcarts.com/" },
+            { name: "About", url: "https://uniongolfcarts.com/about" }
           ],
           people: [
             {
@@ -85,15 +84,15 @@ export default function AboutPage() {
       <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={getHeroBackgroundStyle("about")}>
         <div className="max-w-7xl mx-auto text-center">
           <h1 className="text-5xl font-bold mb-6">
-            About Bayville Golf Carts
+            About Union Golf Carts
           </h1>
           <p className="text-xl mb-8 max-w-3xl mx-auto">
-            Since 2008, we've been Bayville's premier destination for premium golf carts, 
-            exceptional service, and unmatched customer care. Serving all Ocean County municipalities 
+            Since 2010, we've been Union County's premier destination for premium golf carts, 
+            exceptional service, and unmatched customer care. Serving all Union County municipalities 
             across New Jersey with pride and professionalism.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
+            <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-white">
               Contact Our Team
             </Button>
             <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-blue-600">

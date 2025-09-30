@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { DELAWARE_MUNICIPALITIES_LIST } from "@/data/allDelawareMunicipalities";
+import { UNION_COUNTY_LOCATIONS_LIST } from "@/data/unionCountyLocations";
 
 export default function Footer() {
   return (
@@ -10,7 +10,7 @@ export default function Footer() {
           {/* Company Description */}
           <div className="md:hidden">
             <p className="text-gray-600 text-sm leading-relaxed">
-              New Jersey's premier golf cart dealership serving Bayville area at 385 Atlantic City Blvd, Bayville, NJ 08721 with quality carts and expert service.
+              Union Golf Carts - Union County, New Jersey's premier golf cart dealership serving all municipalities with quality carts and expert service.
             </p>
           </div>
 
@@ -49,13 +49,13 @@ export default function Footer() {
           {/* Mobile: Contact Info */}
           <div className="md:hidden">
             <div className="space-y-2">
-              <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
-              <p className="text-gray-600 text-sm">Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com</p>
-              <p className="text-gray-600 text-sm">Address: 385 Atlantic City Blvd, Bayville, NJ 08721</p>
+              <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-908-555-0123" className="hover:text-blue-600">1-908-555-0123</a></p>
+              <p className="text-gray-600 text-sm">Email: info@uniongolfcarts.com</p>
+              <p className="text-gray-600 text-sm">Serving Union County, New Jersey</p>
               <div className="text-gray-600 text-sm">
-                <p>Mon-Fri: 9AM-5PM</p>
+                <p>Mon-Fri: 9AM-6PM</p>
                 <p>Sat: 9AM-5PM</p>
-                <p>Sun: Closed</p>
+                <p>Sun: By Appointment</p>
               </div>
             </div>
           </div>
@@ -65,7 +65,7 @@ export default function Footer() {
             {/* Company Description */}
             <div className="md:col-span-1">
               <p className="text-gray-600 text-sm leading-relaxed">
-                New Jersey's premier golf cart dealership serving Bayville area at 385 Atlantic City Blvd, Bayville, NJ 08721 with quality carts and expert service.
+                Union Golf Carts - Union County, New Jersey's premier golf cart dealership serving all municipalities with quality carts and expert service.
               </p>
             </div>
 
@@ -124,32 +124,32 @@ export default function Footer() {
                 <li><Link href="/policies/staffing-report" className="text-gray-600 hover:text-gray-900 text-sm">Staffing Report</Link></li>
               </ul>
               <div className="space-y-2">
-                <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
-                <p className="text-gray-600 text-sm">Email: info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com</p>
-                <p className="text-gray-600 text-sm">Address: 385 Atlantic City Blvd, Bayville, NJ 08721</p>
+                <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-908-555-0123" className="hover:text-blue-600">1-908-555-0123</a></p>
+                <p className="text-gray-600 text-sm">Email: info@uniongolfcarts.com</p>
+                <p className="text-gray-600 text-sm">Serving Union County, NJ</p>
                 <div className="text-gray-600 text-sm">
-                  <p>Mon-Fri: 9AM-5PM</p>
+                  <p>Mon-Fri: 9AM-6PM</p>
                   <p>Sat: 9AM-5PM</p>
-                  <p>Sun: Closed</p>
+                  <p>Sun: By Appointment</p>
                 </div>
               </div>
             </div>
           </div>
         </div>
 
-        {/* Towns Served - Lackawanna County */}
+        {/* Towns Served - Union County */}
         <div className="border-t border-gray-200 pt-8 mb-8">
           <h3 className="text-lg font-semibold text-gray-900 mb-6 text-center">
-            Bayville area Locations We Serve
+            Union County Municipalities We Serve
           </h3>
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-3 text-center">
-            {DELAWARE_MUNICIPALITIES_LIST.map((municipality, index) => (
+            {UNION_COUNTY_LOCATIONS_LIST.map((municipality, index) => (
               <Link 
                 key={`${municipality.slug}-${index}`}
                 href={municipality.url} 
                 className="text-gray-600 text-sm hover:text-blue-600 transition-colors"
               >
-                {municipality.name} Golf Carts
+                {municipality.name}
               </Link>
             ))}
           </div>
@@ -159,12 +159,12 @@ export default function Footer() {
         <div className="border-t border-gray-200 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-4 md:space-y-0">
             <div className="text-gray-600 text-sm">
-              © 2025 Bayville Golf Carts. All rights reserved. | 
-              <Link href="/privacy-policy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
-              <Link href="/terms-of-service" className="hover:text-gray-900 ml-1">Terms of Service</Link>
+              © 2025 Union Golf Carts. All rights reserved. | 
+              <Link href="/privacy" className="hover:text-gray-900 ml-1">Privacy Policy</Link> | 
+              <Link href="/policies/terms-conditions" className="hover:text-gray-900 ml-1">Terms of Service</Link>
             </div>
             <div className="text-gray-600 text-sm">
-              Bayville Golf Carts - Serving all Bayville area locations with premium golf carts and exceptional service.
+              Union Golf Carts - Serving all Union County, New Jersey municipalities with premium golf carts and exceptional service.
             </div>
           </div>
         </div>

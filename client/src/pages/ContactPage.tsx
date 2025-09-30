@@ -74,31 +74,31 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Bayville Golf Carts - Main Location",
-      value: "Serving Ocean County, Bayville, NJ 08721",
-      phone: "1-844-844-6638",
+      label: "Union Golf Carts - Service Area",
+      value: "Serving all Union County, New Jersey municipalities",
+      phone: "1-908-555-0123",
     },
     {
       icon: MapPin,
-      label: "Bayville area Service Area",
-      value: "Serving all Ocean County municipalities and communities",
-      phone: "1-844-844-6638",
+      label: "Union County Service Coverage",
+      value: "Elizabeth, Westfield, Summit, Linden, Plainfield, and all Union County towns",
+      phone: "1-908-555-0123",
     },
     {
       icon: Phone,
       label: "Main Phone Line",
-      value: "1-844-844-6638",
+      value: "1-908-555-0123",
     },
     {
       icon: Mail,
       label: "Email",
-      value: "info@bayvillegolfcarts.com | bayvillegolfcarts@gmail.com",
+      value: "info@uniongolfcarts.com",
     },
     {
       icon: Globe,
       label: "Website",
-      value: "bayvillegolfcarts.com",
-      link: "https://bayvillegolfcarts.com",
+      value: "uniongolfcarts.com",
+      link: "https://uniongolfcarts.com",
     },
   ];
 

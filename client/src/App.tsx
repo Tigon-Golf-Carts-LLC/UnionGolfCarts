@@ -23,37 +23,10 @@ import NewAboutPage from "@/pages/NewAboutPage";
 import EcoImpactPage from "@/pages/EcoImpactPage";
 import FinancingPage from "@/pages/FinancingPage";
 
-// Bayville area Pages
-
-// Bayville area Location Pages
-import {
-  BayvillePage,
-  TomsRiverPage,
-  BeachwoodPage,
-  OceanGatePage,
-  PineBeachPage,
-  IslandHeightsPage,
-  SouthTomsRiverPage,
-  SeasideHeightsPage,
-  SeasideParkPage,
-  LanokaHarborPage,
-  BerkeleyShoresPage,
-  BarnegatPage,
-  LaceyTownshipPage,
-  ManchesterTownshipPage,
-  OceanTownshipPage,
-  LittleEggHarborPage,
-  TuckertonPage,
-  BarnegatLightPage,
-  BeachHavenPage,
-  SurfCityPage,
-  ShipBottomPage,
-  LongBeachTownshipPage,
-  StaffordTownshipPage,
-  BerkeleyTownshipPage
-} from "@/pages/locations/OceanCountyLocationPages";
-
-
+// Union County Pages
+import UnionCountyPage from "@/pages/UnionCountyPage";
+import UnionCountyMunicipalityPage from "@/pages/UnionCountyMunicipalityPage";
+import { UNION_COUNTY_LOCATIONS, getUnionCountyLocationBySlug } from "@/data/unionCountyLocations";
 
 import { PrivacyPolicyPage } from "@/pages/PrivacyPolicyPage";
 import { TermsOfServicePage } from "@/pages/TermsOfServicePage";
@@ -71,10 +44,8 @@ import DiversityPolicyPage from "@/pages/policies/DiversityPolicyPage";
 import EthicsPolicyPage from "@/pages/policies/EthicsPolicyPage";
 import StaffingReportPage from "@/pages/policies/StaffingReportPage";
 
-// Sussex County Municipality Pages - All 27 location pages created
-// Complete coverage of every municipality in Sussex County, Delaware
-
-// Note: Individual vehicle detail pages removed - using dynamic VehicleDetailPage instead
+// Union County Municipality Pages - All 24 location pages created
+// Complete coverage of every municipality in Union County, New Jersey
 
 const queryClient = new QueryClient({
   defaultOptions: {
@@ -122,10 +93,8 @@ export default function App() {
             <Route path="/privacy" component={PrivacyPolicyPage} />
             <Route path="/terms" component={TermsOfServicePage} />
             
-            {/* Bayville area Pages */}
-            <Route path="/toms-river-golf-carts" component={TomsRiverPage} />
-            <Route path="/seaside-heights-golf-carts" component={SeasideHeightsPage} />
-            <Route path="/beachwood-golf-carts" component={BeachwoodPage} />
+            {/* Union County Landing Page */}
+            <Route path="/union-county-new-jersey" component={UnionCountyPage} />
 
             {/* Policy Pages */}
             <Route path="/policies/terms-conditions" component={TermsConditionsPage} />
@@ -140,33 +109,15 @@ export default function App() {
             <Route path="/policies/ethics-policy" component={EthicsPolicyPage} />
             <Route path="/policies/staffing-report" component={StaffingReportPage} />
 
-            {/* Bayville area Municipality Pages - All 24 locations */}
-            <Route path="/bayville-golf-carts" component={BayvillePage} />
-            <Route path="/toms-river-golf-carts" component={TomsRiverPage} />
-            <Route path="/beachwood-golf-carts" component={BeachwoodPage} />
-            <Route path="/ocean-gate-golf-carts" component={OceanGatePage} />
-            <Route path="/pine-beach-golf-carts" component={PineBeachPage} />
-            <Route path="/island-heights-golf-carts" component={IslandHeightsPage} />
-            <Route path="/south-toms-river-golf-carts" component={SouthTomsRiverPage} />
-            <Route path="/seaside-heights-golf-carts" component={SeasideHeightsPage} />
-            <Route path="/seaside-park-golf-carts" component={SeasideParkPage} />
-            <Route path="/lanoka-harbor-golf-carts" component={LanokaHarborPage} />
-            <Route path="/berkeley-shores-golf-carts" component={BerkeleyShoresPage} />
-            <Route path="/barnegat-golf-carts" component={BarnegatPage} />
-            <Route path="/lacey-township-golf-carts" component={LaceyTownshipPage} />
-            <Route path="/manchester-township-golf-carts" component={ManchesterTownshipPage} />
-            <Route path="/ocean-township-golf-carts" component={OceanTownshipPage} />
-            <Route path="/little-egg-harbor-golf-carts" component={LittleEggHarborPage} />
-            <Route path="/tuckerton-golf-carts" component={TuckertonPage} />
-            <Route path="/barnegat-light-golf-carts" component={BarnegatLightPage} />
-            <Route path="/beach-haven-golf-carts" component={BeachHavenPage} />
-            <Route path="/surf-city-golf-carts" component={SurfCityPage} />
-            <Route path="/ship-bottom-golf-carts" component={ShipBottomPage} />
-            <Route path="/long-beach-township-golf-carts" component={LongBeachTownshipPage} />
-            <Route path="/stafford-township-golf-carts" component={StaffordTownshipPage} />
-            <Route path="/berkeley-township-golf-carts" component={BerkeleyTownshipPage} />
-
-
+            {/* Union County Municipality Pages - All 24 locations dynamically routed */}
+            {UNION_COUNTY_LOCATIONS.map((location) => (
+              <Route 
+                key={location.slug} 
+                path={location.url}
+              >
+                {() => <UnionCountyMunicipalityPage location={location} />}
+              </Route>
+            ))}
 
             {/* All vehicle detail pages handled by dynamic VehicleDetailPage component */}
 
