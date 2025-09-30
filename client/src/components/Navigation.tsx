@@ -41,7 +41,7 @@ export default function Navigation() {
                   alt="Union Golf Carts - Union County New Jersey" 
                   className="h-20 w-auto"
                 />
-                <div className="text-xl font-bold text-blue-600" style={{lineHeight: '1.1'}}>
+                <div className="text-xl font-bold text-[#0e2e55]" style={{lineHeight: '1.1'}}>
                   UNION<br />
                   GOLF CARTS
                 </div>
