@@ -57,13 +57,13 @@ export default function LocalBusinessSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": "https://uniongolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
+        "url": "https://uniongolfcarts.com/attached_assets/union golf carts (1)_1759256386937.png",
         "width": 400,
         "height": 400
       },
       "logo": {
         "@type": "ImageObject",
-        "url": "https://uniongolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
+        "url": "https://uniongolfcarts.com/attached_assets/union golf carts (1)_1759256386937.png",
         "width": 400,
         "height": 400
       },

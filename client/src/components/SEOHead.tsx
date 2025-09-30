@@ -128,7 +128,7 @@ export default function SEOHead({
     updateMetaTag("application-name", "Union Golf Carts");
     updateMetaTag("theme-color", "#0e2e55");
     updateMetaTag("msapplication-TileColor", "#0e2e55");
-    updateMetaTag("msapplication-TileImage", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png");
+    updateMetaTag("msapplication-TileImage", "/attached_assets/union golf carts (1)_1759256386937.png");
 
     // Search Engine Verification
     updateMetaTag("google-site-verification", "G-DTDH7LVGPN");
@@ -151,9 +151,9 @@ export default function SEOHead({
     updateMetaTag("og:see_also", "https://www.pinterest.com/uniongolfcarts/", true);
 
     // Set favicon and icons
-    updateLinkTag("icon", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png", { type: "image/png", sizes: "32x32" });
-    updateLinkTag("apple-touch-icon", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png", { sizes: "180x180" });
-    updateLinkTag("mask-icon", "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png", { color: "#0e2e55" });
+    updateLinkTag("icon", "/attached_assets/union golf carts (1)_1759256386937.png", { type: "image/png", sizes: "32x32" });
+    updateLinkTag("apple-touch-icon", "/attached_assets/union golf carts (1)_1759256386937.png", { sizes: "180x180" });
+    updateLinkTag("mask-icon", "/attached_assets/union golf carts (1)_1759256386937.png", { color: "#0e2e55" });
 
     // Social Media Profile Links
     updateLinkTag("me", "https://www.facebook.com/uniongolfcarts/");
@@ -182,7 +182,7 @@ export default function SEOHead({
       "telephone": "+1-908-555-0123",
       "email": "info@uniongolfcarts.com",
       "url": canonicalUrl,
-      "logo": "https://uniongolfcarts.com/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png",
+      "logo": "https://uniongolfcarts.com/attached_assets/union golf carts (1)_1759256386937.png",
       "image": `https://uniongolfcarts.com${finalOgImage}`,
       "serviceArea": {
         "@type": "GeoCircle",

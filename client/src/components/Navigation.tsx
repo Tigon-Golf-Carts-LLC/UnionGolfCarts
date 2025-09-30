@@ -35,11 +35,12 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-24">
           <div className="flex items-center space-x-3">
             <Link href="/">
-              <div className="cursor-pointer">
-                <div className="text-xl font-bold text-blue-600" style={{lineHeight: '1.1'}}>
-                  UNION<br />
-                  GOLF CARTS
-                </div>
+              <div className="cursor-pointer flex items-center">
+                <img 
+                  src="/attached_assets/union golf carts (1)_1759256386937.png" 
+                  alt="Union Golf Carts - Union County New Jersey" 
+                  className="h-20 w-auto"
+                />
               </div>
             </Link>
           </div>

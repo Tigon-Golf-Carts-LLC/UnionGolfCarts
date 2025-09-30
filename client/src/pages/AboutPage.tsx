@@ -62,19 +62,19 @@ export default function AboutPage() {
               name: "Mike Johnson",
               jobTitle: "General Manager",
               description: "Leading our team with passion for customer service and golf cart expertise with 15+ years experience",
-              image: "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png"
+              image: "/attached_assets/union golf carts (1)_1759256386937.png"
             },
             {
               name: "Sarah Davis",
               jobTitle: "Service Manager", 
               description: "Certified technician ensuring quality service and customer satisfaction with 12+ years experience",
-              image: "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png"
+              image: "/attached_assets/union golf carts (1)_1759256386937.png"
             },
             {
               name: "Tom Wilson",
               jobTitle: "Sales Director",
               description: "Helping customers find the perfect golf cart for their needs with 10+ years experience",
-              image: "/attached_assets/BAYVILLE GOLF CARTS (1)_1756300912850.png"
+              image: "/attached_assets/union golf carts (1)_1759256386937.png"
             }
           ]
         }}
