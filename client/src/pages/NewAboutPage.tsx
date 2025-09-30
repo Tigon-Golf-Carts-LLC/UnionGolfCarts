@@ -168,7 +168,7 @@ export default function NewAboutPage() {
                     <div className="bg-white p-4 rounded-lg shadow">
                       <h4 className="font-semibold text-theme-orange">Delaware Golf Carts</h4>
                       <p className="text-gray-600">Serving all Delaware counties</p>
-                      <p className="text-gray-700">1-908-555-0123</p>
+                      <p className="text-gray-700">1-844-844-6638</p>
                       <p className="text-gray-600">info@delawaregolfcarts.com</p>
                     </div>
                   </div>
@@ -307,9 +307,9 @@ export default function NewAboutPage() {
                   Contact Us Today
                 </Button>
               </Link>
-              <a href="tel:1-908-555-0123">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-white text-theme-primary hover:bg-gray-100">
-                  Call 1-908-555-0123
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -326,7 +326,7 @@ export default function NewAboutPage() {
                   <CardTitle>Call Us</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-2xl font-bold text-theme-orange mb-2">1-908-555-0123</p>
+                  <p className="text-2xl font-bold text-theme-orange mb-2">1-844-844-6638</p>
                   <p className="text-gray-600">Available 7 days a week</p>
                 </CardContent>
               </Card>

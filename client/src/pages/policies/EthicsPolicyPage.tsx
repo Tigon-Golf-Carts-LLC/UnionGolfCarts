@@ -6,7 +6,7 @@ export default function EthicsPolicyPage() {
     <>
       <SEOHead 
         title="Ethics Policy"
-        description="Learn about Union Golf Carts' code of ethics and business conduct standards for employees, customers and partners in New Jersey. Call 1-908-555-0123."
+        description="Learn about Union Golf Carts' code of ethics and business conduct standards for employees, customers and partners in New Jersey. Call 1-844-844-6638."
         keywords="ethics policy, business ethics, Union County golf carts, code of conduct New Jersey"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 1_1756238390938.jpeg"
       />
@@ -242,7 +242,7 @@ export default function EthicsPolicyPage() {
                 <p className="mb-2"><strong>Ethics and Compliance</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
                 <p className="mb-2">Email: info@uniongolfcarts.com (Confidential Ethics Reports)</p>
-                <p className="mb-2">Phone: 1-908-555-0123</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p className="mb-2">Website: uniongolfcarts.com</p>
                 <p>Confidential and anonymous reporting available</p>

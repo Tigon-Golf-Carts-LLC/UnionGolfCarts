@@ -37,7 +37,7 @@ export default function LocalBusinessSchema({
     latitude: "40.6639",
     longitude: "-74.3073"
   },
-  telephone = "1-908-555-0123",
+  telephone = "1-844-844-6638",
   email = "info@uniongolfcarts.com",
   url = "https://uniongolfcarts.com",
   openingHours = [

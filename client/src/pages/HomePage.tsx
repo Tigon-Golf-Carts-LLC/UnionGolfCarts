@@ -25,7 +25,7 @@ export default function HomePage() {
       {/* SEO and Schema Markup */}
       <SEOHead 
         title="Union Golf Carts - Union County, New Jersey's Premier Dealership"
-        description="Get premium electric golf carts from Evolution and Denago serving all of Union County, NJ with expert sales, service, and rental solutions. Call 1-908-555-0123."
+        description="Get premium electric golf carts from Evolution and Denago serving all of Union County, NJ with expert sales, service, and rental solutions. Call 1-844-844-6638."
         keywords="golf carts Union County NJ, electric golf carts New Jersey, Denago golf carts Union County, Evolution golf carts NJ, Union golf cart sales service rentals, Elizabeth Westfield Summit Linden"
         canonicalUrl="https://uniongolfcarts.com/"
         ogType="website"
@@ -80,9 +80,9 @@ export default function HomePage() {
                     View Inventory
                   </Button>
                 </Link>
-                <a href="tel:1-908-555-0123">
+                <a href="tel:1-844-844-6638">
                   <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100 hover:text-gray-900 w-full sm:w-auto">
-                    Call Now 1-908-555-0123
+                    Call Now 1-844-844-6638
                   </Button>
                 </a>
               </div>

@@ -5,7 +5,7 @@ export function TermsOfServicePage() {
     <>
       <SEOHead 
         title="Terms of Service"
-        description="Review comprehensive Terms of Service for Union Golf Carts covering golf cart purchasing, rental services and website usage. Call 1-908-555-0123."
+        description="Review comprehensive Terms of Service for Union Golf Carts covering golf cart purchasing, rental services and website usage. Call 1-844-844-6638."
         keywords="terms of service, terms and conditions, golf cart purchase, rental agreement, Union Golf Carts"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 3_1756238390939.jpeg"
       />
@@ -148,7 +148,7 @@ export function TermsOfServicePage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Union Golf Carts</strong></p>
                 <p className="mb-2">Email: info@uniongolfcarts.com</p>
-                <p className="mb-2">Phone: 1-908-555-0123</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Union County, New Jersey - All 24 municipalities</p>
                 <p>Website: uniongolfcarts.com</p>
               </div>

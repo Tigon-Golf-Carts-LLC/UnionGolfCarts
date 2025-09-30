@@ -184,7 +184,7 @@ export default function RentalsPage() {
                   </div>
                 </div>
 
-                <a href="tel:1-908-555-0123">
+                <a href="tel:1-844-844-6638">
                   <Button className="w-full bg-theme-orange hover:bg-orange-600 text-white">
                     <Phone className="w-4 h-4 mr-2" />
                     RESERVE TODAY
@@ -202,7 +202,7 @@ export default function RentalsPage() {
     <>
       <SEOHead 
         title="Golf Cart Rentals in Bayville"
-        description="Rent premium golf carts in Union County, New Jersey with daily, weekly and monthly options including full insurance and delivery service. Call 1-908-555-0123."
+        description="Rent premium golf carts in Union County, New Jersey with daily, weekly and monthly options including full insurance and delivery service. Call 1-844-844-6638."
         keywords="golf cart rental, Union County NJ rentals, golf cart hire, New Jersey golf cart rental"
         canonicalUrl="https://uniongolfcarts.com/rentals"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 3_1756238390939.jpeg"
@@ -219,9 +219,9 @@ export default function RentalsPage() {
             <p className="text-xl mb-8 max-w-3xl mx-auto">
               Rent premium electric golf carts throughout Union County, New Jersey. Perfect for events, vacations, and special occasions.
             </p>
-            <a href="tel:1-908-555-0123">
+            <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call 1-908-555-0123
+                Call 1-844-844-6638
               </Button>
             </a>
           </div>
@@ -280,9 +280,9 @@ export default function RentalsPage() {
             <p className="text-lg text-gray-600 mb-8 max-w-3xl mx-auto">
               Our friendly team is here to help you select the perfect golf cart rental for your needs. Whether it's for a special event, vacation, or business use, we have the right cart at the right price.
             </p>
-            <a href="tel:1-908-555-0123">
+            <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call Now 1-908-555-0123
+                Call Now 1-844-844-6638
               </Button>
             </a>
           </div>

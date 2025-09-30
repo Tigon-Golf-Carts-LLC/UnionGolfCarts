@@ -101,9 +101,9 @@ export default function Navigation() {
             </div>
 
             <div className="flex items-center space-x-4">
-              <a href="tel:1-908-555-0123">
+              <a href="tel:1-844-844-6638">
                 <Button className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 text-sm font-medium">
-                  Call 1-908-555-0123
+                  Call 1-844-844-6638
                 </Button>
               </a>
             </div>
@@ -184,9 +184,9 @@ export default function Navigation() {
                   </div>
                   
                   <div className="border-t pt-4 mt-4">
-                    <a href="tel:1-908-555-0123">
+                    <a href="tel:1-844-844-6638">
                       <Button className="bg-blue-600 hover:bg-blue-700 text-white w-full">
-                        Call 1-908-555-0123
+                        Call 1-844-844-6638
                       </Button>
                     </a>
                   </div>

@@ -6,7 +6,7 @@ export default function DeliveryPolicyPage() {
     <>
       <SEOHead 
         title="Delivery Policy"
-        description="Learn about comprehensive delivery options, fees and policies for golf cart purchases and rentals in Union County, New Jersey with professional service. Call 1-908-555-0123."
+        description="Learn about comprehensive delivery options, fees and policies for golf cart purchases and rentals in Union County, New Jersey with professional service. Call 1-844-844-6638."
         keywords="delivery policy, golf cart delivery, Union County NJ delivery, New Jersey golf cart shipping"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 5_1756238390939.jpeg"
       />
@@ -157,7 +157,7 @@ export default function DeliveryPolicyPage() {
                 <p className="mb-2"><strong>Delivery Scheduling</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
                 <p className="mb-2">Email: info@uniongolfcarts.com</p>
-                <p className="mb-2">Phone: 1-908-555-0123</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p className="mb-2">Hours: Monday-Saturday 8:00 AM - 6:00 PM</p>
                 <p>Sunday: 10:00 AM - 4:00 PM</p>

@@ -5,7 +5,7 @@ export function PrivacyPolicyPage() {
     <>
       <SEOHead 
         title="Privacy Policy"
-        description="Learn how Union Golf Carts collects, uses and protects your personal information when you visit our website or purchase golf carts with transparency. Call 1-908-555-0123."
+        description="Learn how Union Golf Carts collects, uses and protects your personal information when you visit our website or purchase golf carts with transparency. Call 1-844-844-6638."
         keywords="privacy policy, data protection, personal information, Union Golf Carts"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 6_1756238390940.jpeg"
       />
@@ -118,7 +118,7 @@ export function PrivacyPolicyPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Union Golf Carts</strong></p>
                 <p className="mb-2">Email: info@uniongolfcarts.com</p>
-                <p className="mb-2">Phone: 1-908-555-0123</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Union County, New Jersey</p>
                 <p>Website: uniongolfcarts.com</p>
               </div>

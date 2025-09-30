@@ -12,7 +12,7 @@ export default function ShowroomPage() {
     {
       name: "Union Golf Carts",
       address: "Union County, NJ",
-      phone: "1-908-555-0123",
+      phone: "1-844-844-6638",
       coordinates: "40.6639,-74.3073",
       googleMapsUrl: "https://www.google.com/maps/search/Union+County+Golf+Carts+NJ",
       facebookUrl: "#",
@@ -25,7 +25,7 @@ export default function ShowroomPage() {
     {
       name: "Union Golf Carts Service Center",
       address: "Union County, NJ",
-      phone: "1-908-555-0123",
+      phone: "1-844-844-6638",
       coordinates: "40.6639,-74.3073",
       googleMapsUrl: "https://www.google.com/maps/search/Union+County+Golf+Carts+Service+NJ",
       youtubeUrl: "#",
@@ -40,7 +40,7 @@ export default function ShowroomPage() {
     <>
       <SEOHead 
         title="Union Golf Carts New Jersey Showroom"
-        description="Visit Union Golf Carts, New Jersey's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Union County area municipalities. Call 1-908-555-0123."
+        description="Visit Union Golf Carts, New Jersey's premier golf cart showroom with complete DENAGO and EVOLUTION lineup serving all Union County area municipalities. Call 1-844-844-6638."
         keywords="Union County golf carts showroom, golf cart dealership New Jersey, DENAGO EVOLUTION Union County, New Jersey golf cart sales, Union County NJ"
         canonicalUrl="https://uniongolfcarts.com/showroom"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 1_1756238390938.jpeg"
@@ -281,7 +281,7 @@ export default function ShowroomPage() {
                 Schedule Visit
               </Button>
             </Link>
-            <a href="tel:1-908-555-0123">
+            <a href="tel:1-844-844-6638">
               <Button size="lg" variant="outline" className="text-gray-900 bg-white border-white hover:bg-gray-100">
                 <Phone className="w-5 h-5 mr-2" />
                 Call Today

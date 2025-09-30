@@ -76,18 +76,18 @@ export default function ContactPage() {
       icon: MapPin,
       label: "Union Golf Carts - Service Area",
       value: "Serving all Union County, New Jersey municipalities",
-      phone: "1-908-555-0123",
+      phone: "1-844-844-6638",
     },
     {
       icon: MapPin,
       label: "Union County Service Coverage",
       value: "Elizabeth, Westfield, Summit, Linden, Plainfield, and all Union County towns",
-      phone: "1-908-555-0123",
+      phone: "1-844-844-6638",
     },
     {
       icon: Phone,
       label: "Main Phone Line",
-      value: "1-908-555-0123",
+      value: "1-844-844-6638",
     },
     {
       icon: Mail,
@@ -112,7 +112,7 @@ export default function ContactPage() {
     <>
       <SEOHead 
         title="Contact UNION Golf Carts"
-        description="Connect with UNION Golf Carts for premier sales, service, and support throughout Union County, New Jersey. Call 1-908-555-0123."
+        description="Connect with UNION Golf Carts for premier sales, service, and support throughout Union County, New Jersey. Call 1-844-844-6638."
         keywords="contact Union golf carts, golf cart sales Union County NJ, Union County golf cart service"
         canonicalUrl="https://uniongolfcarts.com/contact"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 3_1756238390939.jpeg"
@@ -131,10 +131,10 @@ export default function ContactPage() {
               Serving all 24 municipalities in Union County.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-908-555-0123">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-908-555-0123
+                  Call 1-844-844-6638
                 </Button>
               </a>
               <a href="mailto:info@uniongolfcarts.com">

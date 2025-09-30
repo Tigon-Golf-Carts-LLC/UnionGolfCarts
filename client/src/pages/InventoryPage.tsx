@@ -57,7 +57,7 @@ export default function InventoryPage() {
       {/* SEO and Schema Markup */}
       <SEOHead 
         title="Golf Cart Inventory - Union Golf Carts"
-        description="Browse premium electric golf carts from DENAGO and Evolution at Union Golf Carts with expert service throughout New Jersey. Call 1-908-555-0123."
+        description="Browse premium electric golf carts from DENAGO and Evolution at Union Golf Carts with expert service throughout New Jersey. Call 1-844-844-6638."
         keywords="golf cart inventory Union County NJ, electric golf carts for sale, DENAGO golf carts, Evolution golf carts, new golf carts New Jersey"
         canonicalUrl="https://uniongolfcarts.com/inventory"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 2_1756238390939.jpeg"
@@ -179,8 +179,8 @@ export default function InventoryPage() {
                 Contact Our Team
               </Button>
             </Link>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 w-full sm:w-auto" onClick={() => window.open("tel:1-908-555-0123")}>
-              Call 1-908-555-0123
+            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-blue-600 w-full sm:w-auto" onClick={() => window.open("tel:1-844-844-6638")}>
+              Call 1-844-844-6638
             </Button>
           </div>
         </div>

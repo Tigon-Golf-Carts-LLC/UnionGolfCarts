@@ -88,7 +88,7 @@ export default function ServicesPage() {
       {/* SEO and Schema Markup */}
       <SEOHead 
         title="Golf Cart Services in Bayville"
-        description="Professional golf cart maintenance, repair, customization and warranty services in Union County, New Jersey with certified technicians and quality care. Call 1-908-555-0123."
+        description="Professional golf cart maintenance, repair, customization and warranty services in Union County, New Jersey with certified technicians and quality care. Call 1-844-844-6638."
         keywords="golf cart service Union County NJ, golf cart repair New Jersey, golf cart maintenance, battery service, customization"
         canonicalUrl="https://uniongolfcarts.com/services"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 4_1756238390939.jpeg"
@@ -245,9 +245,9 @@ export default function ServicesPage() {
             Keep your golf cart running smoothly with professional service
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <a href="tel:1-908-555-0123">
+            <a href="tel:1-844-844-6638">
               <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
-                Call 1-908-555-0123
+                Call 1-844-844-6638
               </Button>
             </a>
             <Button size="lg" variant="outline" className="text-white border-white hover:bg-white hover:text-theme-primary">

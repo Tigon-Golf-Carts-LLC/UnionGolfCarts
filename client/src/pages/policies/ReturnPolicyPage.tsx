@@ -6,7 +6,7 @@ export default function ReturnPolicyPage() {
     <>
       <SEOHead 
         title="Return Policy"
-        description="Learn about Union Golf Carts return policy for golf cart purchases, accessories and parts with clear conditions, timelines and procedures. Call 1-908-555-0123."
+        description="Learn about Union Golf Carts return policy for golf cart purchases, accessories and parts with clear conditions, timelines and procedures. Call 1-844-844-6638."
         keywords="return policy, golf cart returns, Union County golf carts, refund policy New Jersey"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 2_1756238390939.jpeg"
       />
@@ -82,7 +82,7 @@ export default function ReturnPolicyPage() {
               <h3 className="text-xl font-semibold text-gray-800 mt-6 mb-3">Authorization Required</h3>
               <p className="mb-4">All returns must be pre-authorized. To initiate a return:</p>
               <ul className="list-disc pl-6 mb-6">
-                <li>Contact us at info@uniongolfcarts.com or 1-908-555-0123</li>
+                <li>Contact us at info@uniongolfcarts.com or 1-844-844-6638</li>
                 <li>Provide order number and reason for return</li>
                 <li>Receive return authorization number (RMA)</li>
                 <li>Include RMA number with returned item</li>
@@ -128,7 +128,7 @@ export default function ReturnPolicyPage() {
                 <p className="mb-2"><strong>Returns Department</strong></p>
                 <p className="mb-2">Lackawanna County Golf Carts</p>
                 <p className="mb-2">Email: info@uniongolfcarts.com</p>
-                <p className="mb-2">Phone: 1-908-555-0123</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p>Website: uniongolfcarts.com</p>
               </div>

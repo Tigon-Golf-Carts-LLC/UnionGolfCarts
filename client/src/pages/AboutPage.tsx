@@ -43,7 +43,7 @@ export default function AboutPage() {
       {/* SEO and Schema Markup */}
       <SEOHead 
         title="About Union Golf Carts - Union County's Premier Golf Cart Dealer"
-        description="Learn about Union Golf Carts, your trusted Union County golf cart dealership with expert team, authorized Denago and Evolution dealer services. Call 1-908-555-0123."
+        description="Learn about Union Golf Carts, your trusted Union County golf cart dealership with expert team, authorized Denago and Evolution dealer services. Call 1-844-844-6638."
         keywords="about Union Golf Carts, golf cart dealership Union County NJ, Denago Evolution dealer, golf cart service team"
         canonicalUrl="https://uniongolfcarts.com/about"
       />

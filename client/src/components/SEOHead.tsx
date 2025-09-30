@@ -179,7 +179,7 @@ export default function SEOHead({
         "addressRegion": "NJ",
         "addressCountry": "US"
       },
-      "telephone": "+1-908-555-0123",
+      "telephone": "+1-844-844-6638",
       "email": "info@uniongolfcarts.com",
       "url": canonicalUrl,
       "logo": "https://uniongolfcarts.com/attached_assets/union golf carts (1)_1759256386937.png",
@@ -246,7 +246,7 @@ export default function SEOHead({
       "name": "Union Golf Carts",
       "image": `https://uniongolfcarts.com${finalOgImage}`,
       "url": canonicalUrl || "https://uniongolfcarts.com",
-      "telephone": "+1-908-555-0123",
+      "telephone": "+1-844-844-6638",
       "email": "info@uniongolfcarts.com",
       "priceRange": "$$",
       "address": {

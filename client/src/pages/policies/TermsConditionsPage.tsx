@@ -6,7 +6,7 @@ export default function TermsConditionsPage() {
     <>
       <SEOHead 
         title="Terms & Conditions"
-        description="Read the complete terms and conditions for Union Golf Carts with clear rights and responsibilities for purchasing, renting, or servicing golf carts. Call 1-908-555-0123."
+        description="Read the complete terms and conditions for Union Golf Carts with clear rights and responsibilities for purchasing, renting, or servicing golf carts. Call 1-844-844-6638."
         keywords="terms conditions, Union County golf carts, New Jersey golf cart terms, legal agreement"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 1_1756238390938.jpeg"
       />
@@ -102,7 +102,7 @@ export default function TermsConditionsPage() {
               <div className="bg-gray-50 p-6 rounded-lg">
                 <p className="mb-2"><strong>Lackawanna County Golf Carts</strong></p>
                 <p className="mb-2">Email: info@uniongolfcarts.com</p>
-                <p className="mb-2">Phone: 1-908-555-0123</p>
+                <p className="mb-2">Phone: 1-844-844-6638</p>
                 <p className="mb-2">Serving Lackawanna County, Pennsylvania</p>
                 <p>Website: uniongolfcarts.com</p>
               </div>

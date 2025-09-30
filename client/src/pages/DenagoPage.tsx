@@ -139,7 +139,7 @@ export default function DenagoPage() {
     <>
       <SEOHead 
         title="DENAGO Electric Golf Carts"
-        description="Discover DENAGO electric golf carts in Union County, New Jersey with premium EV CITY, EV NOMAD, and EV ROVER series featuring advanced all-wheel drive technology. Call 1-908-555-0123."
+        description="Discover DENAGO electric golf carts in Union County, New Jersey with premium EV CITY, EV NOMAD, and EV ROVER series featuring advanced all-wheel drive technology. Call 1-844-844-6638."
         keywords="DENAGO golf carts Union County NJ, electric golf carts New Jersey, DENAGO EV CITY, DENAGO EV NOMAD, DENAGO EV ROVER, off-road golf carts"
         canonicalUrl="https://uniongolfcarts.com/denago"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 4_1756238390939.jpeg"
@@ -164,10 +164,10 @@ export default function DenagoPage() {
               technology with rugged durability for unmatched adventure capability in Union County, New Jersey.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-908-555-0123">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-908-555-0123
+                  Call 1-844-844-6638
                 </Button>
               </a>
               <Link href="/inventory">
@@ -419,10 +419,10 @@ export default function DenagoPage() {
               about DENAGO's revolutionary electric vehicle technology.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-908-555-0123">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-908-555-0123
+                  Call 1-844-844-6638
                 </Button>
               </a>
               <Link href="/contact">

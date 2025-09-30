@@ -227,7 +227,7 @@ export default function EvolutionPage() {
     <>
       <SEOHead 
         title="EVOLUTION Golf Carts"
-        description="Discover EVOLUTION golf carts in Union County, New Jersey with complete D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN and D6 MAX series lineup. Call 1-908-555-0123."
+        description="Discover EVOLUTION golf carts in Union County, New Jersey with complete D5 RANGER, MAVERICK, CLASSIC, CARRIER, FORESTER, TURFMAN and D6 MAX series lineup. Call 1-844-844-6638."
         keywords="EVOLUTION golf carts Union County NJ, electric golf carts New Jersey, EVOLUTION D5 RANGER, EVOLUTION MAVERICK, EVOLUTION CLASSIC, golf cart sales New Jersey"
         canonicalUrl="https://uniongolfcarts.com/evolution"
         heroBackgroundImage="/attached_assets/Union Golf Carts - Golf Carts In Union County New Jersey 5_1756238390939.jpeg"
@@ -252,10 +252,10 @@ export default function EvolutionPage() {
               premium quality, innovative design, and reliable performance for Union County, New Jersey.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-908-555-0123">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-908-555-0123
+                  Call 1-844-844-6638
                 </Button>
               </a>
               <Link href="/inventory">
@@ -508,10 +508,10 @@ export default function EvolutionPage() {
               and find the perfect electric vehicle for your needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <a href="tel:1-908-555-0123">
+              <a href="tel:1-844-844-6638">
                 <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">
                   <Phone className="w-5 h-5 mr-2" />
-                  Call 1-908-555-0123
+                  Call 1-844-844-6638
                 </Button>
               </a>
               <Link href="/contact">
