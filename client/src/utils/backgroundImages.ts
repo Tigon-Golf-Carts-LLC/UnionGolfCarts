@@ -1,12 +1,16 @@
-// Bayville Golf Carts - Professional Dealership Background Images  
-// 6 new professional Bayville golf cart dealership images for dynamic backgrounds
+// Union Golf Carts - Professional Dealership Background Images  
+// 10 professional Union Golf Carts dealership showroom images for dynamic backgrounds
 
-import image1 from "@assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey_1756238390938.jpeg";
-import image2 from "@assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg";
-import image3 from "@assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg";
-import image4 from "@assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 4_1756238390939.jpeg";
-import image5 from "@assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 5_1756238390939.jpeg";
-import image6 from "@assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 6_1756238390940.jpeg";
+import image1 from "@assets/a-photograph-captures-a-smiling-young-wo_24PblDhSS2CKD8fNtVC-ZQ_LEGv9tkgQrynA_8Wyx8M4Q_1759262111572.png";
+import image2 from "@assets/a-photograph-showcases-a-smiling-young-w_QXhI0SlsSI2G7YLZU-pIRw_gWWphkGKShCQDIF2G6xUzQ_1759262111572.png";
+import image3 from "@assets/a-photograph-captures-a-smiling-young-wo_DbECQ_B9SbqkMzwF9FRiTQ_gWWphkGKShCQDIF2G6xUzQ_1759262111572.png";
+import image4 from "@assets/a-photograph-captures-a-smiling-young-wo_8QV-hueyQouiUOhrYnaCGw_gWWphkGKShCQDIF2G6xUzQ_1759262111572.png";
+import image5 from "@assets/a-photograph-captures-a-smiling-young-wo__UBWdRGNSZKv2ONaKRXk_A_gWWphkGKShCQDIF2G6xUzQ_1759262111573.png";
+import image6 from "@assets/a-photograph-showcases-a-smiling-young-w_rrxMPuJNTKWlEk2VU6I7AQ_-cDAg1x1R9qlPh0yjUiq6w_1759262111573.png";
+import image7 from "@assets/a-photograph-captures-a-smiling-young-wo_rIhm6H_DQl20quoh-53_fA_-cDAg1x1R9qlPh0yjUiq6w_1759262111573.png";
+import image8 from "@assets/a-photograph-captures-a-smiling-young-wo_DCNBsCM0TeivTzTmuDrtNQ_-cDAg1x1R9qlPh0yjUiq6w_1759262111574.png";
+import image9 from "@assets/a-photograph-depicts-a-smiling-young-wom_UMJ4hPqKSqayihJndxi4sA_LEGv9tkgQrynA_8Wyx8M4Q_1759262111574.png";
+import image10 from "@assets/a-photograph-depicts-a-smiling-young-wom_TglW64vZTcG_rwZLKTP-LA_LEGv9tkgQrynA_8Wyx8M4Q_1759262111574.png";
 
 export const backgroundImages = [
   image1,
@@ -15,24 +19,29 @@ export const backgroundImages = [
   image4,
   image5,
   image6,
+  image7,
+  image8,
+  image9,
+  image10,
 ];
 
 // Page-specific background image assignments for consistency
 export const pageBackgrounds = {
-  home: image1,           // Bayville Golf Carts main dealership for homepage
-  inventory: image2,      // Bayville Golf Carts showroom display
-  rentals: image3,        // Bayville Golf Carts service-focused view
-  services: image4,       // Bayville Golf Carts professional service area
-  about: image5,          // Bayville Golf Carts welcoming interior
-  contact: image6,        // Bayville Golf Carts customer service area
-  showroom: image1,       // Bayville Golf Carts premium showroom
-  denago: image4,         // Bayville Golf Carts service area for Denago vehicles
-  evolution: image5,      // Bayville Golf Carts interior for Evolution vehicles
-  vehicle: image3,        // Bayville Golf Carts individual vehicle display
-  vehicleDetail: image2,  // Bayville Golf Carts premium vehicle showcase
-  counties: image2,       // Bayville Golf Carts for county pages
-  locations: image6,      // Bayville Golf Carts for location pages
-  default: image1,        // Bayville Golf Carts main dealership as fallback
+  home: image1,           // Union Golf Carts main dealership for homepage
+  inventory: image2,      // Union Golf Carts showroom display
+  rentals: image3,        // Union Golf Carts service-focused view
+  services: image4,       // Union Golf Carts professional service area
+  about: image5,          // Union Golf Carts welcoming interior
+  contact: image6,        // Union Golf Carts customer service area
+  showroom: image7,       // Union Golf Carts premium showroom
+  denago: image8,         // Union Golf Carts service area for Denago vehicles
+  evolution: image9,      // Union Golf Carts interior for Evolution vehicles
+  financing: image10,     // Union Golf Carts financing area
+  vehicle: image3,        // Union Golf Carts individual vehicle display
+  vehicleDetail: image2,  // Union Golf Carts premium vehicle showcase
+  counties: image4,       // Union Golf Carts for county pages
+  locations: image5,      // Union Golf Carts for location pages
+  default: image1,        // Union Golf Carts main dealership as fallback
 };
 
 // Function to get background image for a specific page
