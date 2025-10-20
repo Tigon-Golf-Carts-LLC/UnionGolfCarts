@@ -8,8 +8,8 @@ export function generateGoogleMapsEmbed(locationName: string, locationType?: str
   
   // Create the full location string with proper formatting for Google Maps
   const fullLocation = locationType 
-    ? `${cleanLocationName} ${locationType}, Bayville, NJ 08721`
-    : `${cleanLocationName}, Bayville, NJ 08721`;
+    ? `${cleanLocationName} ${locationType}, Springfield, NJ 07081`
+    : `${cleanLocationName}, Springfield, NJ 07081`;
   
   // Encode the location for the URL
   const encodedLocation = encodeURIComponent(fullLocation);
@@ -22,8 +22,8 @@ export function generateGoogleMapsEmbedLegacy(locationName: string, locationType
   // Alternative method using the older embed format (more reliable for some locations)
   const cleanLocationName = locationName.trim();
   const fullLocation = locationType 
-    ? `${cleanLocationName} ${locationType}, Bayville, NJ 08721`
-    : `${cleanLocationName}, Bayville, NJ 08721`;
+    ? `${cleanLocationName} ${locationType}, Springfield, NJ 07081`
+    : `${cleanLocationName}, Springfield, NJ 07081`;
   
   // Encode for legacy embed format
   const encodedLocation = encodeURIComponent(fullLocation);

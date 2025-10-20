@@ -51,6 +51,7 @@ export default function Footer() {
             <div className="space-y-2">
               <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
               <p className="text-gray-600 text-sm">Email: info@uniongolfcarts.com</p>
+              <p className="text-gray-600 text-sm">308 Morris Ave, Springfield, NJ 07081</p>
               <p className="text-gray-600 text-sm">Serving Union County, New Jersey</p>
               <div className="text-gray-600 text-sm">
                 <p>Mon-Fri: 9AM-6PM</p>
@@ -126,6 +127,7 @@ export default function Footer() {
               <div className="space-y-2">
                 <p className="text-gray-900 font-semibold text-sm">Phone: <a href="tel:1-844-844-6638" className="hover:text-blue-600">1-844-844-6638</a></p>
                 <p className="text-gray-600 text-sm">Email: info@uniongolfcarts.com</p>
+                <p className="text-gray-600 text-sm">308 Morris Ave, Springfield, NJ 07081</p>
                 <p className="text-gray-600 text-sm">Serving Union County, NJ</p>
                 <div className="text-gray-600 text-sm">
                   <p>Mon-Fri: 9AM-6PM</p>

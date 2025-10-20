@@ -80,9 +80,9 @@ export default function SEOHead({
     
     // Geo Meta Tags
     updateMetaTag("geo.region", "US-NJ");
-    updateMetaTag("geo.placename", townName || "Union County, New Jersey");
-    updateMetaTag("geo.position", "40.6639;-74.3073");
-    updateMetaTag("ICBM", "40.6639, -74.3073");
+    updateMetaTag("geo.placename", townName || "Springfield, New Jersey");
+    updateMetaTag("geo.position", "40.7001;-74.3207");
+    updateMetaTag("ICBM", "40.7001, -74.3207");
 
     // Canonical & Alternate Links
     if (canonicalUrl) {
@@ -139,7 +139,7 @@ export default function SEOHead({
     updateMetaTag("reply-to", "info@uniongolfcarts.com");
     updateMetaTag("owner", "Union Golf Carts");
     updateMetaTag("telephone", "+19085550123");
-    updateMetaTag("address", townName ? `${townName}, NJ, United States` : "Union County, NJ 08721, United States");
+    updateMetaTag("address", townName ? `${townName}, NJ, United States` : "Springfield, NJ 07081, United States");
 
     // Additional SEO Meta Tags
     updateMetaTag("referrer", "no-referrer-when-downgrade");
@@ -254,7 +254,7 @@ export default function SEOHead({
         "streetAddress": "Union County",
         "addressLocality": "Union County",
         "addressRegion": "NJ",
-        "postalCode": "08721",
+        "postalCode": "07081",
         "addressCountry": "US"
       },
       "geo": {

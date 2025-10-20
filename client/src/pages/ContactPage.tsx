@@ -74,14 +74,14 @@ export default function ContactPage() {
   const contactInfo = [
     {
       icon: MapPin,
-      label: "Union Golf Carts - Service Area",
-      value: "Serving all Union County, New Jersey municipalities",
+      label: "Union Golf Carts - Business Address",
+      value: "308 Morris Ave, Springfield, NJ 07081",
       phone: "1-844-844-6638",
     },
     {
       icon: MapPin,
       label: "Union County Service Coverage",
-      value: "Elizabeth, Westfield, Summit, Linden, Plainfield, and all Union County towns",
+      value: "Serving all Union County municipalities - Elizabeth, Westfield, Summit, Linden, Plainfield, and all Union County towns",
       phone: "1-844-844-6638",
     },
     {

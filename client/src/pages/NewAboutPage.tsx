@@ -64,7 +64,7 @@ export default function NewAboutPage() {
     <>
       <SEOHead 
         title="About Union Golf Carts - Your Premier Union County area Golf Cart Dealer"
-        description="Learn about Union Golf Carts, New Jersey's trusted golf cart dealer serving Union County area with premium DENAGO and EVOLUTION vehicles at 385 Atlantic City Blvd, Union County, NJ 08721."
+        description="Learn about Union Golf Carts, New Jersey's trusted golf cart dealer serving Union County area with premium DENAGO and EVOLUTION vehicles at 308 Morris Ave, Springfield, NJ 07081."
         keywords="Union County golf carts, about us, golf cart dealer New Jersey, DENAGO dealer, EVOLUTION dealer, Union County NJ"
         canonicalUrl="https://uniongolfcarts.com/about"
         ogImage="/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"

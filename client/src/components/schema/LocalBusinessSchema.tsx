@@ -27,15 +27,15 @@ export default function LocalBusinessSchema({
   name = "Union Golf Carts",
   description = "Premier golf cart dealership in Union County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing.",
   address = {
-    streetAddress: "Serving Union County",
-    addressLocality: "Union County",
+    streetAddress: "308 Morris Ave",
+    addressLocality: "Springfield",
     addressRegion: "NJ",
-    postalCode: "",
+    postalCode: "07081",
     addressCountry: "US"
   },
   geo = {
-    latitude: "40.6639",
-    longitude: "-74.3073"
+    latitude: "40.7001",
+    longitude: "-74.3207"
   },
   telephone = "1-844-844-6638",
   email = "info@uniongolfcarts.com",

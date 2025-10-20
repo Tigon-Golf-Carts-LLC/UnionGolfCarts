@@ -22,7 +22,7 @@ const getGoogleMapsEmbedUrl = (townName: string, townType: string): string => {
   const townKey = `${townName.toLowerCase().replace(/\s+/g, '')}_${townType.toLowerCase()}`;
   
   const townMaps: Record<string, string> = {
-    // All 33 Bayville area Towns with Google Maps embeds
+    // All 33 Union County Towns with Google Maps embeds
     'barnegat_township': 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d25080.1!2d-74.2221!3d39.7584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c1949a9a9a9a9a%3A0x9a9a9a9a9a9a9a9a!2sBarnegat%20Township%2C%20NJ!5e0!3m2!1sen!2sus!4v1753141300000!5m2!1sen!2sus',
     'barnegat_light_borough': 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3050.2!2d-74.1087!3d39.7584!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c194b1b1b1b1b1%3A0xb1b1b1b1b1b1b1b1!2sBarnegat%20Light%2C%20NJ!5e0!3m2!1sen!2sus!4v1753141300001!5m2!1sen!2sus',
     'bay_head_borough': 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3020.1!2d-74.0487!3d40.0676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c173a2a2a2a2a2%3A0xa2a2a2a2a2a2a2a2!2sBay%20Head%2C%20NJ!5e0!3m2!1sen!2sus!4v1753141300002!5m2!1sen!2sus',
@@ -95,7 +95,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
         townName={fullTownName}
       />
       {/* SEO Optimized Hero Section */}
-      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/Bayville area Golf Carts New Jersey 3_1753197335727.jpeg')"}}>
+      <section className="relative py-20 px-4 bg-gradient-to-r from-theme-primary to-blue-700 text-white bg-cover bg-center bg-no-repeat" style={{backgroundImage: "linear-gradient(rgba(14, 46, 85, 0.8), rgba(29, 78, 216, 0.8)), url('/attached_assets/Union County Golf Carts New Jersey 3_1753197335727.jpeg')"}}>
         <div className="max-w-7xl mx-auto">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -434,7 +434,7 @@ export default function TownPage({ townName, townType }: TownPageProps) {
             Ready to Get Your Golf Cart in {fullTownName}?
           </h2>
           <p className="text-xl mb-8">
-            Contact Bayville area Golf Carts today for personalized service in {townName}
+            Contact Union County Golf Carts today for personalized service in {townName}
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-theme-orange hover:bg-orange-600 text-white">

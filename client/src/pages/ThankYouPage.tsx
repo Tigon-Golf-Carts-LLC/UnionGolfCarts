@@ -129,7 +129,7 @@ export default function ThankYouPage() {
                 <div>
                   <h3 className="font-semibold text-gray-900 mb-2">Bayville Golf Carts</h3>
                   <p className="text-gray-600 text-sm mb-1">Serving Union County</p>
-                  <p className="text-gray-600 text-sm mb-1">Bayville, NJ 08721</p>
+                  <p className="text-gray-600 text-sm mb-1">Springfield, NJ 07081</p>
                   <p className="text-theme-orange font-semibold">1-844-844-6638</p>
                 </div>
                 <div>

@@ -43,7 +43,7 @@ export default function VehicleSchema({
         "priceCurrency": "USD",
         "seller": {
           "@type": "Organization",
-          "name": "Bayville Golf Carts",
+          "name": "Union Golf Carts",
           "telephone": "1-844-844-6638",
           "email": "info@bayvillegolfcarts.com",
           "address": {

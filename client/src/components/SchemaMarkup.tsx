@@ -15,23 +15,24 @@ export default function SchemaMarkup({ schema }: SchemaMarkupProps) {
 export const generateOrganizationSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Organization",
-  "name": "Bayville Golf Carts",
-  "alternateName": "CCGC",
-  "description": "Premier golf cart dealer in Bayville, New Jersey specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
-  "url": "https://bayvillegolfcarts.com",
-  "logo": "https://bayvillegolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
+  "name": "Union Golf Carts",
+  "alternateName": "UGC",
+  "description": "Premier golf cart dealer in Union County, New Jersey specializing in DENAGO and EVOLUTION electric vehicles with sales, service, and rentals.",
+  "url": "https://uniongolfcarts.com",
+  "logo": "https://uniongolfcarts.com/attached_assets/union%20golf%20carts%20(1)_1759256386937.png",
   "image": [
-    "https://bayvillegolfcarts.com/attached_assets/Luzerne%20County%20Golf%20Carts_1753809066045.png",
-    "https://bayvillegolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
+    "https://uniongolfcarts.com/attached_assets/union%20golf%20carts%20(1)_1759256386937.png",
+    "https://uniongolfcarts.com/attached_assets/a-photograph-of-a-modern-golf-cart-deale_1Cnk505HSlGhjw-TPLFg9w_nDZV9Dn5QHiGR5OY8JPBgA_1753453234033.png"
   ],
   "telephone": "1-844-844-6638",
-  "email": "sales@bayvillegolfcarts.com",
+  "email": "info@uniongolfcarts.com",
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "308 Morris Ave",
     "addressRegion": "NJ",
     "addressCountry": "US",
-    "addressLocality": "Bayville",
-    "postalCode": "08721"
+    "addressLocality": "Springfield",
+    "postalCode": "07081"
   },
   "areaServed": {
     "@type": "State",
@@ -41,8 +42,8 @@ export const generateOrganizationSchema = () => ({
     "@type": "GeoCircle",
     "geoMidpoint": {
       "@type": "GeoCoordinates",
-      "latitude": 39.9106,
-      "longitude": -74.1569
+      "latitude": 40.7001,
+      "longitude": -74.3207
     },
     "geoRadius": "25000"
   },
@@ -51,8 +52,8 @@ export const generateOrganizationSchema = () => ({
   "slogan": "Professional golf cart services delivered to your town",
   "brand": ["DENAGO", "EVOLUTION"],
   "sameAs": [
-    "https://www.facebook.com/carbongolfcarts",
-    "https://www.instagram.com/carbongolfcarts"
+    "https://www.facebook.com/uniongolfcarts",
+    "https://www.instagram.com/uniongolfcarts"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -86,12 +87,12 @@ export const generateOrganizationSchema = () => ({
 export const generateLocalBusinessSchema = () => ({
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
-  "@id": "https://bayvillegolfcarts.com/#localbusiness",
-  "name": "Bayville Golf Carts",
-  "description": "Premier golf cart dealer serving all 24 Bayville area municipalities with electric vehicle sales, service, and rentals.",
-  "url": "https://bayvillegolfcarts.com",
+  "@id": "https://uniongolfcarts.com/#localbusiness",
+  "name": "Union Golf Carts",
+  "description": "Premier golf cart dealer serving all Union County municipalities with electric vehicle sales, service, and rentals.",
+  "url": "https://uniongolfcarts.com",
   "telephone": "1-844-844-6638",
-  "email": "sales@bayvillegolfcarts.com",
+  "email": "info@uniongolfcarts.com",
   "priceRange": "$$$",
   "currenciesAccepted": "USD",
   "paymentAccepted": "Cash, Credit Card, Financing",
@@ -101,22 +102,23 @@ export const generateLocalBusinessSchema = () => ({
   ],
   "address": {
     "@type": "PostalAddress",
+    "streetAddress": "308 Morris Ave",
     "addressRegion": "NJ",
     "addressCountry": "US",
-    "addressLocality": "Bayville area"
+    "addressLocality": "Springfield",
+    "postalCode": "07081"
   },
   "geo": {
     "@type": "GeoCoordinates",
-    "latitude": 40.6023,
-    "longitude": -75.4714
+    "latitude": 40.7001,
+    "longitude": -74.3207
   },
   "areaServed": [
-    "Allentown", "Bethlehem", "Emmaus", "Macungie", "Catasauqua", "Coopersburg",
-    "Fountain Hill", "Alburtis", "Slatington", "Coplay", "Lower Macungie Township",
-    "South Whitehall Township", "Upper Macungie Township", "Whitehall Township",
-    "Salisbury Township", "North Whitehall Township", "Upper Saucon Township",
-    "Lower Milford Township", "Lynn Township", "Heidelberg Township", "Washington Township",
-    "Weisenberg Township", "Lowhill Township", "Upper Saucon Township"
+    "Elizabeth", "Westfield", "Summit", "Linden", "Plainfield", "Rahway",
+    "Cranford", "Clark", "Roselle", "Hillside", "Union", "Springfield",
+    "Berkeley Heights", "New Providence", "Kenilworth", "Garwood", "Roselle Park",
+    "Mountainside", "Winfield", "Fanwood", "Scotch Plains", "Watchung",
+    "Middlesex", "Dunellen", "Union County"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
@@ -145,21 +147,21 @@ export const generateLocalBusinessSchema = () => ({
 export const generateWebsiteSchema = () => ({
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "@id": "https://bayvillegolfcarts.com/#website",
-  "name": "Bayville Golf Carts",
-  "description": "Official website for Bayville Golf Carts - New Jersey's premier electric golf cart dealer",
-  "url": "https://bayvillegolfcarts.com",
+  "@id": "https://uniongolfcarts.com/#website",
+  "name": "Union Golf Carts",
+  "description": "Official website for Union Golf Carts - Union County's premier electric golf cart dealer",
+  "url": "https://uniongolfcarts.com",
   "potentialAction": {
     "@type": "SearchAction",
     "target": {
       "@type": "EntryPoint",
-      "urlTemplate": "https://bayvillegolfcarts.com/inventory?search={search_term_string}"
+      "urlTemplate": "https://uniongolfcarts.com/inventory?search={search_term_string}"
     },
     "query-input": "required name=search_term_string"
   },
   "publisher": {
     "@type": "Organization",
-    "name": "Bayville Golf Carts"
+    "name": "Union Golf Carts"
   }
 });
 
@@ -177,7 +179,7 @@ export const generateBreadcrumbSchema = (items: Array<{name: string, url: string
 export const generateProductSchema = (vehicle: any) => ({
   "@context": "https://schema.org",
   "@type": "Product",
-  "@id": `https://bayvillegolfcarts.com/vehicles/${vehicle.id}#product`,
+  "@id": `https://uniongolfcarts.com/vehicles/${vehicle.id}#product`,
   "name": vehicle.name,
   "description": vehicle.description,
   "brand": {
@@ -185,7 +187,7 @@ export const generateProductSchema = (vehicle: any) => ({
     "name": vehicle.brand
   },
   "category": vehicle.category,
-  "image": vehicle.images?.map((img: string) => `https://bayvillegolfcarts.com${img}`) || [],
+  "image": vehicle.images?.map((img: string) => `https://uniongolfcarts.com${img}`) || [],
   "offers": {
     "@type": "Offer",
     "price": vehicle.price,

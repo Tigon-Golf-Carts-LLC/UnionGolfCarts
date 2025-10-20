@@ -8,8 +8,8 @@ interface WebsiteSchemaProps {
 
 export default function WebsiteSchema({ 
   url = "https://bayvillegolfcarts.com",
-  name = "Bayville Golf Carts",
-  description = "Premier golf cart dealership in Bayville, New Jersey"
+  name = "Union Golf Carts",
+  description = "Premier golf cart dealership in Union County, New Jersey"
 }: WebsiteSchemaProps) {
   useEffect(() => {
     const structuredData = {
@@ -20,7 +20,7 @@ export default function WebsiteSchema({
       "url": url,
       "publisher": {
         "@type": "Organization",
-        "name": "Bayville Golf Carts",
+        "name": "Union Golf Carts",
         "logo": {
           "@type": "ImageObject",
           "url": "https://bayvillegolfcarts.com/logo.png",

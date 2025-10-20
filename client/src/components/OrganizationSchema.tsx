@@ -9,25 +9,25 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
     const baseStructuredData = {
       "@context": "https://schema.org",
       "@type": "Organization",
-      "name": "Bayville Golf Carts",
-      "description": "Premier golf cart dealership in Bayville, New Jersey specializing in electric golf carts, sales, service, rentals, and financing serving Bayville, Toms River, Seaside Heights, and all Bayville area communities.",
-      "url": "https://bayvillegolfcarts.com",
-      "logo": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
-      "image": "https://bayvillegolfcarts.com/attached_assets/Bayville_Golf_Carts_logo.png",
+      "name": "Union Golf Carts",
+      "description": "Premier golf cart dealership in Union County, New Jersey specializing in electric golf carts, sales, service, rentals, and financing serving Springfield, Elizabeth, Westfield, Summit, and all Union County communities.",
+      "url": "https://uniongolfcarts.com",
+      "logo": "https://uniongolfcarts.com/attached_assets/union golf carts (1)_1759256386937.png",
+      "image": "https://uniongolfcarts.com/attached_assets/union golf carts (1)_1759256386937.png",
       "telephone": "+1-844-844-6638",
-      "email": "info@bayvillegolfcarts.com",
+      "email": "info@uniongolfcarts.com",
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "385 Atlantic City Blvd",
-        "addressLocality": "Bayville",
+        "streetAddress": "308 Morris Ave",
+        "addressLocality": "Springfield",
         "addressRegion": "NJ",
-        "postalCode": "08721",
+        "postalCode": "07081",
         "addressCountry": "US"
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": "39.9090",
-        "longitude": "-74.1521"
+        "latitude": "40.7001",
+        "longitude": "-74.3207"
       },
       "openingHours": [
         "Mo-Fr 09:00-18:00",
@@ -35,7 +35,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
       ],
       "serviceArea": {
         "@type": "AdministrativeArea",
-        "name": "Bayville, New Jersey"
+        "name": "Union County, New Jersey"
       },
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
@@ -99,9 +99,9 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "worstRating": "1"
       },
       "sameAs": [
-        "https://www.facebook.com/bayvillegolfcarts",
-        "https://www.instagram.com/bayvillegolfcarts",
-        "https://www.linkedin.com/company/bayvillegolfcarts"
+        "https://www.facebook.com/uniongolfcarts",
+        "https://www.instagram.com/uniongolfcarts",
+        "https://www.linkedin.com/company/uniongolfcarts"
       ]
     };
 
@@ -132,7 +132,7 @@ export default function OrganizationSchema({ pageType = "home" }: OrganizationSc
         "@type": "Organization",
         "provider": {
           "@type": "Organization",
-          "name": "Bayville Golf Carts"
+          "name": "Union Golf Carts"
         }
       } as any;
     }

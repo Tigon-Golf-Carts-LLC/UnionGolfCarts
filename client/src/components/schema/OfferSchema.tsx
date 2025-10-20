@@ -34,9 +34,9 @@ export default function OfferSchema({
   validFrom,
   validThrough,
   seller = {
-    name: "Bayville Golf Carts",
+    name: "Union Golf Carts",
     telephone: "1-844-844-6638",
-    email: "info@bayvillegolfcarts.com"
+    email: "info@uniongolfcarts.com"
   },
   eligibleRegion = "Union County, NJ",
   priceSpecification = []
@@ -63,8 +63,10 @@ export default function OfferSchema({
         ...(seller.email && { "email": seller.email }),
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Bayville",
+          "streetAddress": "308 Morris Ave",
+          "addressLocality": "Springfield",
           "addressRegion": "NJ",
+          "postalCode": "07081",
           "addressCountry": "US"
         }
       },
