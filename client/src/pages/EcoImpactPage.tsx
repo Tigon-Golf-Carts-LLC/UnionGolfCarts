@@ -69,7 +69,7 @@ export default function EcoImpactPage() {
         title="Calculate Your Environmental Impact"
         description="Calculate your environmental impact and savings with electric golf carts featuring CO₂ reduction, fuel savings and carbon offset benefits. Call 1-844-844-6638."
         keywords="eco impact calculator, electric golf cart environmental benefits, carbon footprint reduction, CO2 savings, sustainable transportation Bayville NJ"
-        canonicalUrl="https://bayvillegolfcarts.com/eco-impact"
+        canonicalUrl="https://uniongolfcarts.com/eco-impact"
         heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg"
         ogType="website"
       />

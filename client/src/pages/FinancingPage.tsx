@@ -113,7 +113,7 @@ export default function FinancingPage() {
         title="Apply For Street Legal LSV, NEV & Golf Cart Financing"
         description="Apply for flexible golf cart financing with Bayville Golf Carts with multiple options for DENAGO and EVOLUTION vehicles plus quick approval and competitive rates. Call 1-844-844-6638."
         keywords="golf cart financing, Bayville NJ golf cart loans, LSV financing, NEV financing, electric vehicle financing, golf cart payment plans"
-        canonicalUrl="https://bayvillegolfcarts.com/financing"
+        canonicalUrl="https://uniongolfcarts.com/financing"
         heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 3_1756238390939.jpeg"
         ogType="website"
       />

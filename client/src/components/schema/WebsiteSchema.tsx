@@ -7,7 +7,7 @@ interface WebsiteSchemaProps {
 }
 
 export default function WebsiteSchema({ 
-  url = "https://bayvillegolfcarts.com",
+  url = "https://uniongolfcarts.com",
   name = "Union Golf Carts",
   description = "Premier golf cart dealership in Union County, New Jersey"
 }: WebsiteSchemaProps) {
@@ -23,7 +23,7 @@ export default function WebsiteSchema({
         "name": "Union Golf Carts",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://bayvillegolfcarts.com/logo.png",
+          "url": "https://uniongolfcarts.com/attached_assets/union%20golf%20carts%20(1)_1759256386937.png",
           "width": 400,
           "height": 400
         }
@@ -37,9 +37,9 @@ export default function WebsiteSchema({
         "query-input": "required name=search_term_string"
       },
       "sameAs": [
-        "https://www.facebook.com/carbongolfcarts",
-        "https://twitter.com/carbongolfcarts",
-        "https://www.instagram.com/carbongolfcarts"
+        "https://www.facebook.com/uniongolfcarts",
+        "https://twitter.com/uniongolfcarts",
+        "https://www.instagram.com/uniongolfcarts"
       ]
     };
     

@@ -52,7 +52,7 @@ export default function CountyPageTemplate({ county, municipalities }: CountyPag
         title={`${name} Golf Carts`}
         description={`Get professional golf cart sales, rentals and service throughout ${name} with DENAGO and EVOLUTION electric vehicles from expert Bayville specialists. Call 1-844-844-6638.`}
         keywords={`${name} golf carts, Bayville area golf cart sales, ${name} golf cart rentals, DENAGO ${name}, EVOLUTION ${name}, New Jersey golf carts`}
-        canonicalUrl={`https://bayvillegolfcarts.com${county.url}`}
+        canonicalUrl={`https://uniongolfcarts.com${county.url}`}
         heroBackgroundImage="/attached_assets/Bayville Golf Carts - Golf Carts In Bayville New Jersey 2_1756238390939.jpeg"
         ogType="website"
       />

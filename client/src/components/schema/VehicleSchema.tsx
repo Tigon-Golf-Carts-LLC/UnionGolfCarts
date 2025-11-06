@@ -91,8 +91,8 @@ export default function VehicleSchema({
       "availability": `https://schema.org/${offers?.availability || availability}`,
       "seller": offers?.seller || {
         "@type": "Organization",
-        "name": "Lackawanna County Golf Carts",
-        "url": "https://bayvillegolfcarts.com"
+        "name": "Union Golf Carts",
+        "url": "https://uniongolfcarts.com"
       }
     }
   };

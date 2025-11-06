@@ -57,7 +57,7 @@ export default function ProductSchema({
       "description": description,
       "image": {
         "@type": "ImageObject",
-        "url": `https://bayvillegolfcarts.com/attached_assets/${image}`,
+        "url": `https://uniongolfcarts.com/attached_assets/${image}`,
         "width": 800,
         "height": 600
       },
@@ -79,13 +79,15 @@ export default function ProductSchema({
         ...(priceValidUntil && { "priceValidUntil": priceValidUntil }),
         "seller": {
           "@type": "Organization",
-          "name": "Lackawanna County Golf Carts",
+          "name": "Union Golf Carts",
           "telephone": "1-844-844-6638",
-          "email": "info@bayvillegolfcarts.com",
+          "email": "info@uniongolfcarts.com",
           "address": {
             "@type": "PostalAddress",
-            "addressLocality": "Lackawanna County",
-            "addressRegion": "PA",
+            "streetAddress": "308 Morris Ave",
+            "addressLocality": "Springfield",
+            "addressRegion": "NJ",
+            "postalCode": "07081",
             "addressCountry": "US"
           }
         },

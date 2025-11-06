@@ -29,7 +29,7 @@ export default function VehicleSchema({
         "name": brand
       },
       "description": description,
-      "image": `https://bayvillegolfcarts.com/attached_assets/${image}`,
+      "image": `https://uniongolfcarts.com/attached_assets/${image}`,
       "url": url,
       "category": "Golf Cart",
       "manufacturer": {
@@ -45,7 +45,7 @@ export default function VehicleSchema({
           "@type": "Organization",
           "name": "Union Golf Carts",
           "telephone": "1-844-844-6638",
-          "email": "info@bayvillegolfcarts.com",
+          "email": "info@uniongolfcarts.com",
           "address": {
             "@type": "PostalAddress",
             "addressRegion": "NJ",

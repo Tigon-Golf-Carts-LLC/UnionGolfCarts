@@ -195,11 +195,11 @@ export const generateProductSchema = (vehicle: any) => ({
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
     "seller": {
       "@type": "Organization",
-      "name": "Bayville Golf Carts",
+      "name": "Union Golf Carts",
       "telephone": "1-844-844-6638",
-      "email": "info@bayvillegolfcarts.com"
+      "email": "info@uniongolfcarts.com"
     },
-    "url": `https://bayvillegolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://uniongolfcarts.com/vehicles/${vehicle.id}`
   },
   "aggregateRating": {
     "@type": "AggregateRating",
@@ -240,10 +240,10 @@ export const generateServiceSchema = () => ({
   "@context": "https://schema.org",
   "@type": "Service",
   "name": "Golf Cart Services",
-  "description": "Comprehensive golf cart sales, service, repair, and rental services in Bayville, New Jersey",
+  "description": "Comprehensive golf cart sales, service, repair, and rental services in Union County, New Jersey",
   "provider": {
     "@type": "LocalBusiness",
-    "name": "Bayville Golf Carts"
+    "name": "Union Golf Carts"
   },
   "areaServed": {
     "@type": "State",
@@ -300,24 +300,24 @@ export const generateOfferCatalogSchema = (vehicles: any[]) => ({
       "@type": "Product",
       "name": vehicle.name,
       "brand": vehicle.brand,
-      "image": vehicle.images?.[0] ? `https://bayvillegolfcarts.com${vehicle.images[0]}` : undefined
+      "image": vehicle.images?.[0] ? `https://uniongolfcarts.com${vehicle.images[0]}` : undefined
     },
     "price": vehicle.price,
     "priceCurrency": "USD",
     "availability": vehicle.inStock ? "https://schema.org/InStock" : "https://schema.org/OutOfStock",
-    "url": `https://bayvillegolfcarts.com/vehicles/${vehicle.id}`
+    "url": `https://uniongolfcarts.com/vehicles/${vehicle.id}`
   }))
 });
 
 export const generateContactPageSchema = () => ({
   "@context": "https://schema.org",
   "@type": "ContactPage",
-  "name": "Contact Bayville area Golf Carts",
-  "description": "Get in touch with Bayville area Golf Carts for sales, service, rentals, and support",
-  "url": "https://bayvillegolfcarts.com/contact",
+  "name": "Contact Union Golf Carts",
+  "description": "Get in touch with Union Golf Carts for sales, service, rentals, and support",
+  "url": "https://uniongolfcarts.com/contact",
   "mainEntity": {
     "@type": "Organization",
-    "name": "Bayville area Golf Carts",
+    "name": "Union Golf Carts",
     "contactPoint": [
       {
         "@type": "ContactPoint",
@@ -328,7 +328,7 @@ export const generateContactPageSchema = () => ({
       },
       {
         "@type": "ContactPoint",
-        "email": "sales@bayvillegolfcarts.com",
+        "email": "info@uniongolfcarts.com",
         "contactType": "sales",
         "areaServed": "US"
       }
@@ -340,17 +340,17 @@ export const generateTownPageSchema = (townName: string) => ({
   "@context": "https://schema.org",
   "@type": "WebPage",
   "name": `Golf Carts in ${townName}`,
-  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Bayville, New Jersey`,
-  "url": `https://bayvillegolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`,
+  "description": `Professional golf cart sales, service, and rentals delivered to ${townName}, Union County, New Jersey`,
+  "url": `https://uniongolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`,
   "mainEntity": {
     "@type": "LocalBusiness",
-    "name": "Bayville Golf Carts",
+    "name": "Union Golf Carts",
     "areaServed": {
       "@type": "City",
       "name": townName,
       "containedInPlace": {
         "@type": "AdministrativeArea",
-        "name": "Bayville area",
+        "name": "Union County",
         "containedInPlace": {
           "@type": "State",
           "name": "New Jersey"
@@ -365,13 +365,13 @@ export const generateTownPageSchema = (townName: string) => ({
         "@type": "ListItem",
         "position": 1,
         "name": "Home",
-        "item": "https://bayvillegolfcarts.com"
+        "item": "https://uniongolfcarts.com"
       },
       {
         "@type": "ListItem", 
         "position": 2,
         "name": `${townName} Golf Carts`,
-        "item": `https://bayvillegolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
+        "item": `https://uniongolfcarts.com/towns/${townName.toLowerCase().replace(/\s+/g, '-')}`
       }
     ]
   }

@@ -12,13 +12,13 @@ interface SiteNavigationSchemaProps {
 
 export default function SiteNavigationSchema({ 
   navigationItems = [
-    { name: "Home", url: "https://bayvillegolfcarts.com/", description: "Lackawanna County Golf Carts homepage" },
-    { name: "Inventory", url: "https://bayvillegolfcarts.com/inventory", description: "Browse our golf cart inventory" },
-    { name: "Rentals", url: "https://bayvillegolfcarts.com/rentals", description: "Golf cart rental services" },
-    { name: "Services", url: "https://bayvillegolfcarts.com/services", description: "Golf cart maintenance and repair services" },
-    { name: "Showroom", url: "https://bayvillegolfcarts.com/showroom", description: "Visit our showroom locations" },
-    { name: "About", url: "https://bayvillegolfcarts.com/about", description: "About Lackawanna County Golf Carts" },
-    { name: "Contact", url: "https://bayvillegolfcarts.com/contact", description: "Contact information and locations" }
+    { name: "Home", url: "https://uniongolfcarts.com/", description: "Union Golf Carts homepage" },
+    { name: "Inventory", url: "https://uniongolfcarts.com/inventory", description: "Browse our golf cart inventory" },
+    { name: "Rentals", url: "https://uniongolfcarts.com/rentals", description: "Golf cart rental services" },
+    { name: "Services", url: "https://uniongolfcarts.com/services", description: "Golf cart maintenance and repair services" },
+    { name: "Showroom", url: "https://uniongolfcarts.com/showroom", description: "Visit our showroom locations" },
+    { name: "About", url: "https://uniongolfcarts.com/about", description: "About Union Golf Carts" },
+    { name: "Contact", url: "https://uniongolfcarts.com/contact", description: "Contact information and locations" }
   ]
 }: SiteNavigationSchemaProps) {
   useEffect(() => {
@@ -28,8 +28,8 @@ export default function SiteNavigationSchema({
       "name": "Main Navigation",
       "about": {
         "@type": "WebSite",
-        "name": "Atlantic County Golf Carts",
-        "url": "https://bayvillegolfcarts.com"
+        "name": "Union Golf Carts",
+        "url": "https://uniongolfcarts.com"
       },
       "hasPart": navigationItems.map((item, index) => ({
         "@type": "WebPageElement",

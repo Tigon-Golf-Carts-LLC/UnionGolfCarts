@@ -89,9 +89,9 @@ export default function VehicleDetailPage() {
   }
 
   const breadcrumbItems = [
-    { name: "Home", url: "https://bayvillegolfcarts.com" },
-    { name: "Inventory", url: "https://bayvillegolfcarts.com/inventory" },
-    { name: vehicle.name, url: `https://bayvillegolfcarts.com/vehicle/${vehicle.id}` }
+    { name: "Home", url: "https://uniongolfcarts.com" },
+    { name: "Inventory", url: "https://uniongolfcarts.com/inventory" },
+    { name: vehicle.name, url: `https://uniongolfcarts.com/vehicle/${vehicle.id}` }
   ];
 
   return (
@@ -101,14 +101,14 @@ export default function VehicleDetailPage() {
         <title>{vehicle.name} - ${vehicle.price.toLocaleString()} | Lackawanna County Golf Carts</title>
         <meta name="description" content={`${vehicle.name} for sale at Lackawanna County Golf Carts. ${vehicle.description} Price: $${vehicle.price.toLocaleString()}. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart available now.`} />
         <meta name="keywords" content={`${vehicle.name}, ${vehicle.brand} golf cart, ${vehicle.category} golf cart, Luzerne County golf carts, TIGON dealer Pennsylvania, electric golf cart ${vehicle.specifications.seatingCapacity} seater`} />
-        <link rel="canonical" href={`https://bayvillegolfcarts.com/vehicle/${vehicle.id}`} />
+        <link rel="canonical" href={`https://uniongolfcarts.com/vehicle/${vehicle.id}`} />
         
         {/* Open Graph */}
-        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Lackawanna County Golf Carts`} />
-        <meta property="og:description" content={`${vehicle.description} Available now at Lackawanna County Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with ${vehicle.specifications.range} range.`} />
-        <meta property="og:url" content={`https://bayvillegolfcarts.com/vehicle/${vehicle.id}`} />
+        <meta property="og:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()} | Union Golf Carts`} />
+        <meta property="og:description" content={`${vehicle.description} Available now at Union Golf Carts. ${vehicle.specifications.seatingCapacity}-passenger ${vehicle.brand} golf cart with ${vehicle.specifications.range} range.`} />
+        <meta property="og:url" content={`https://uniongolfcarts.com/vehicle/${vehicle.id}`} />
         <meta property="og:type" content="product" />
-        <meta property="og:image" content={`https://bayvillegolfcarts.com${vehicle.images[0]}`} />
+        <meta property="og:image" content={`https://uniongolfcarts.com${vehicle.images[0]}`} />
         <meta property="product:price:amount" content={vehicle.price.toString()} />
         <meta property="product:price:currency" content="USD" />
         <meta property="product:availability" content={vehicle.inStock ? "in stock" : "out of stock"} />
@@ -118,7 +118,7 @@ export default function VehicleDetailPage() {
         <meta name="twitter:card" content="summary_large_image" />
         <meta name="twitter:title" content={`${vehicle.name} - $${vehicle.price.toLocaleString()}`} />
         <meta name="twitter:description" content={vehicle.description} />
-        <meta name="twitter:image" content={`https://bayvillegolfcarts.com${vehicle.images[0]}`} />
+        <meta name="twitter:image" content={`https://uniongolfcarts.com${vehicle.images[0]}`} />
       </Helmet>
 
       {/* Schema Markup */}

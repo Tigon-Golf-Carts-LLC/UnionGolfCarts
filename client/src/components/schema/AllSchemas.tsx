@@ -125,10 +125,10 @@ interface AllSchemasProps {
 
 export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps) {
   const {
-    title = "Lackawanna County Golf Carts",
-    description = "Premier golf cart dealership in Lackawanna County, Pennsylvania",
-    url = "https://bayvillegolfcarts.com",
-    breadcrumbs = [{ name: "Home", url: "https://bayvillegolfcarts.com/" }],
+    title = "Union Golf Carts",
+    description = "Premier golf cart dealership in Union County, New Jersey",
+    url = "https://uniongolfcarts.com",
+    breadcrumbs = [{ name: "Home", url: "https://uniongolfcarts.com/" }],
     vehicleName,
     vehicleBrand,
     vehicleModel,
@@ -166,18 +166,18 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       
       {/* Auto Dealer Schema for all pages */}
       <AutoDealerSchema
-        name="Lackawanna County Golf Carts"
-        description="Premier electric golf cart dealership serving Lackawanna County, Pennsylvania with sales, service, rentals, and financing"
-        url="https://bayvillegolfcarts.com"
+        name="Union Golf Carts"
+        description="Premier electric golf cart dealership serving Union County, New Jersey with sales, service, rentals, and financing"
+        url="https://uniongolfcarts.com"
         address={{
-          streetAddress: "Various Locations",
-          addressLocality: "Lackawanna County",
-          addressRegion: "PA",
-          postalCode: "18101",
+          streetAddress: "308 Morris Ave",
+          addressLocality: "Springfield",
+          addressRegion: "NJ",
+          postalCode: "07081",
           addressCountry: "US"
         }}
         telephone="1-844-844-6638"
-        email="info@bayvillegolfcarts.com"
+        email="info@uniongolfcarts.com"
         brands={["DENAGO", "EVOLUTION"]}
         services={["Golf Cart Sales", "Golf Cart Service", "Golf Cart Rentals", "Financing", "Parts & Accessories"]}
         openingHours={[
@@ -195,8 +195,8 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
       <ContactPointSchema
         contactType="customer service"
         telephone="1-844-844-6638"
-        email="info@bayvillegolfcarts.com"
-        areaServed="Lackawanna County, Pennsylvania"
+        email="info@uniongolfcarts.com"
+        areaServed="Union County, New Jersey"
         availableLanguage={["English"]}
         hoursAvailable={[
           { dayOfWeek: "Monday", opens: "09:00", closes: "18:00" },
@@ -277,7 +277,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             features={vehicleFeatures}
             manufacturer={{
               name: vehicleBrand,
-              url: `https://bayvillegolfcarts.com/${vehicleBrand.toLowerCase()}`
+              url: `https://uniongolfcarts.com/${vehicleBrand.toLowerCase()}`
             }}
           />
           <VehicleSchemaOld
@@ -306,8 +306,8 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
           />
           <BrandSchema
             name={vehicleBrand}
-            description={`${vehicleBrand} electric golf carts available at Lackawanna County Golf Carts`}
-            url={`https://bayvillegolfcarts.com/${vehicleBrand.toLowerCase()}`}
+            description={`${vehicleBrand} electric golf carts available at Union Golf Carts`}
+            url={`https://uniongolfcarts.com/${vehicleBrand.toLowerCase()}`}
             manufacturer={vehicleBrand}
             products={[{
               name: vehicleName,
@@ -399,7 +399,7 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               addressCountry: "US"
             }}
             telephone="1-844-844-6638"
-            email="info@bayvillegolfcarts.com"
+            email="info@uniongolfcarts.com"
             brands={["DENAGO", "EVOLUTION"]}
             services={["Golf Cart Sales", "Service & Repair", "Rentals", "Parts & Accessories"]}
           />
@@ -416,18 +416,18 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             longitude={locationLongitude}
           />
           <RentalCarAgencySchema
-            name={`Lackawanna County Golf Carts - ${locationName} Rentals`}
-            description={`Professional golf cart rental services in ${locationName} ${locationType}, Lackawanna County, Pennsylvania`}
+            name={`Union Golf Carts - ${locationName} Rentals`}
+            description={`Professional golf cart rental services in ${locationName} ${locationType}, Union County, New Jersey`}
             url={url}
             address={{
-              streetAddress: "Service Area",
-              addressLocality: locationName,
-              addressRegion: "PA",
-              postalCode: "18000",
+              streetAddress: "308 Morris Ave",
+              addressLocality: "Springfield",
+              addressRegion: "NJ",
+              postalCode: "07081",
               addressCountry: "US"
             }}
             telephone="1-844-844-6638"
-            email="info@bayvillegolfcarts.com"
+            email="info@uniongolfcarts.com"
             areaServed={`${locationName} ${locationType}, Lackawanna County, PA`}
             vehicleTypes={["4-Seater Golf Cart", "6-Seater Golf Cart", "Utility Golf Cart"]}
             rentalPolicies={[
@@ -529,19 +529,19 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
             ]}
           />
           <RentalCarAgencySchema
-            name="Lackawanna County Golf Carts - Rental Services"
-            description="Professional golf cart rental services throughout Lackawanna County, Pennsylvania"
-            url="https://bayvillegolfcarts.com/rentals"
+            name="Union Golf Carts - Rental Services"
+            description="Professional golf cart rental services throughout Union County, New Jersey"
+            url="https://uniongolfcarts.com/rentals"
             address={{
-              streetAddress: "Service Area",
-              addressLocality: "Lackawanna County",
-              addressRegion: "PA",
-              postalCode: "18101",
+              streetAddress: "308 Morris Ave",
+              addressLocality: "Springfield",
+              addressRegion: "NJ",
+              postalCode: "07081",
               addressCountry: "US"
             }}
             telephone="1-844-844-6638"
-            email="info@bayvillegolfcarts.com"
-            areaServed="Lackawanna County, Pennsylvania"
+            email="info@uniongolfcarts.com"
+            areaServed="Union County, New Jersey"
             vehicleTypes={["4-Seater Golf Cart", "6-Seater Golf Cart", "Utility Golf Cart"]}
             rentalPolicies={[
               { type: "Daily Rental", description: "4-Seater and Utility from $245/day, 6-Seater from $295/day" },
@@ -628,8 +628,8 @@ export default function AllSchemas({ pageType, pageData = {} }: AllSchemasProps)
               endDate={event.endDate}
               location={event.location}
               organizer={{
-                name: "Lackawanna County Golf Carts",
-                url: "https://bayvillegolfcarts.com"
+                name: "Union Golf Carts",
+                url: "https://uniongolfcarts.com"
               }}
             />
           ))}

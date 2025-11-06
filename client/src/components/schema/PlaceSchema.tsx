@@ -64,7 +64,7 @@ export default function PlaceSchema({
       }),
       "image": {
         "@type": "ImageObject",
-        "url": "https://bayvillegolfcarts.com/logo.png"
+        "url": "https://uniongolfcarts.com/attached_assets/union%20golf%20carts%20(1)_1759256386937.png"
       }
     };
     
